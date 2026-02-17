@@ -1,0 +1,364 @@
+Hotel Name: Mara Serena Safari Lodge
+
+Location: Masai Mara National Reserve
+
+Rating: 4.8/5
+
+Website: https://www.serenahotels.com/serenamara
+
+Image URL: optional
+
+Description: Luxury lodge with panoramic views of the savannah, fine dining, and guided safari services.
+
+
+Hotel Name: Keekorok Lodge
+
+Location: Masai Mara National Reserve
+
+Rating: 4.6/5
+
+Website: https://www.keekoroklodge.com
+
+Description: Iconic lodge surrounded by wildlife with traditional décor and excellent game-viewing opportunities.
+
+
+Hotel Name: Basecamp Masai Mara
+
+Location: Masai Mara National Reserve
+
+Rating: 4.7/5
+
+Website: https://www.basecampmasaimara.com
+
+Description: Eco-friendly luxury tents offering immersive safari experiences and guided walks with Maasai guides.
+
+
+Hotel Name: Ashnil Mara Camp
+
+Location: Masai Mara National Reserve
+
+Rating: 4.5/5
+
+Website: https://www.ashnil.com/masai-mara
+
+Description: Modern safari camp with spacious tents, a swimming pool, and excellent wildlife sightings nearby.
+
+
+
+Hotel Name: Lemala Kuria Hills
+
+Location: Mara North Conservancy
+
+Rating: 4.7/5
+
+Website: https://www.lemala.com/kuria-hills
+
+Description: Exclusive luxury camp overlooking the Mara plains with spacious tents and private game drives.
+
+
+Hotel Name: Mara Plains Camp
+
+Location: Olare Motorogi Conservancy
+
+Rating: 4.8/5
+
+Website: https://www.andbeyond.com/our-lodges/mara-plains/
+
+Description: Private luxury safari camp with personalized game drives and expert wildlife guides.
+
+
+Hotel Name: Governors’ Camp
+
+Location: Mara Triangle Conservancy
+
+Rating: 4.6/5
+
+Website: https://www.governorscamp.com
+
+Description: Classic safari camp offering intimate encounters with wildlife and easy access to the Mara River.
+
+
+Hotel Name: Sarova Whitesands Beach Resort & Spa
+
+Location: Mfangano Island, Lake Victoria
+
+Rating: 4.7/5
+
+Website: https://www.sarovahotels.com/whitesands-kisumu
+
+Description: Luxury lakeside resort offering water sports, spa services, and panoramic views of Lake Victoria.
+
+
+Hotel Name: Acacia Premier Hotel
+
+Location: Kisumu City
+
+Rating: 4.5/5
+
+Website: https://www.acaciapremier.co.ke
+
+Description: Modern hotel in the heart of Kisumu with comfortable rooms, conference facilities, and easy access to city attractions.
+
+
+Hotel Name: Imperial Hotel Kisumu
+
+Location: Kisumu City
+
+Rating: 4.4/5
+
+Website: https://www.imperialhotels.co.ke/kisumu
+
+Description: Central city hotel with lakeside views, ideal for exploring Kisumu’s cultural and historical landmarks.
+
+
+Hotel Name: Impala Eco Lodge
+
+Location: Kisumu outskirts
+
+Rating: 4.6/5
+
+Website: https://www.impalaecolodge.co.ke
+
+Description: Eco-friendly lodge with immersive nature experiences, walking trails, and birdwatching opportunities.
+
+
+Hotel Name: Medina Palms
+
+Location: Watamu
+
+Rating: 4.8/5
+
+Website: https://www.medinapalms.com
+
+Description: Luxury beachfront villas with direct access to pristine white sands, a spa, and water sports.
+
+
+Hotel Name: Hemingways Watamu
+
+Location: Watamu
+
+Rating: 4.9/5
+
+Website: https://www.hemingways-collection.com/watamu
+
+Description: Exclusive resort offering private suites, oceanfront views, fine dining, and diving excursions.
+
+
+Hotel Name: Malindi Marine Resort
+
+Location: Malindi
+
+Rating: 4.6/5
+
+Website: https://www.malindimarineresort.co.ke
+
+Description: Beach resort with eco-friendly cottages, snorkeling, and guided tours of the marine park.
+
+
+Hotel Name: Watamu Beach Lodge
+
+Location: Watamu
+
+Rating: 4.5/5
+
+Website: https://www.watamubeachlodge.com
+
+Description: Coastal lodge with access to coral reefs, kayaking, and cultural excursions in nearby villages.
+
+
+Hotel Name: Sarova Whitesands Beach Resort & Spa
+
+Location: Nyali, Mombasa
+
+Rating: 4.8/5
+
+Website: https://www.sarovahotels.com/whitesands-kisumu
+
+Description: Luxury beachfront resort with pools, spa, multiple restaurants, and direct access to white sandy beaches.
+
+
+Hotel Name: Voyager Beach Resort
+
+Location: Nyali, Mombasa
+
+Rating: 4.6/5
+
+Website: https://www.voyager.co.ke
+
+Description: Family-friendly resort offering beach access, water sports, entertainment, and wellness facilities.
+
+
+Hotel Name: Serena Beach Resort & Spa
+
+Location: Shanzu, Mombasa
+
+Rating: 4.7/5
+
+Website: https://www.serenahotels.com/serenabeach
+
+Description: Elegant coastal resort with luxury rooms, spa services, and a range of water-based activities.
+
+
+Hotel Name: PrideInn Flamingo Beach Resort
+
+Location: Shanzu, Mombasa
+
+Rating: 4.5/5
+
+Website: https://www.prideinn.co.ke/flamingo-beach
+
+Description: Vibrant beach resort with spacious rooms, swimming pools, and recreational activities for families and couples.
+
+
+Hotel Name: Selenkay Conservancy Camp
+
+Location: Selenkay Conservancy, Narok
+
+Rating: 4.7/5
+
+Website: https://www.selenkayconservancy.com
+
+Description: Luxury tented camp with eco-friendly design, personalized safari experiences, and stunning views of the savannah.
+
+
+Hotel Name: Porini Lion Camp
+
+Location: Selenkay Conservancy
+
+Rating: 4.8/5
+
+Website: https://www.porini.com/lion-camp
+
+Description: Exclusive camp offering guided game drives, walking safaris, and an immersive wildlife experience.
+
+
+Hotel Name: Basecamp Explorer
+
+Location: Selenkay Conservancy
+
+Rating: 4.6/5
+
+Website: https://www.basecampexplorer.com
+
+Description: Eco-conscious camp with comfortable tents, focus on conservation education, and intimate wildlife encounters.
+
+
+Hotel Name: Olare Mara Kempinski
+
+Location: Nearby Olare Motorogi Conservancy
+
+Rating: 4.9/5
+
+Website: https://www.kempinski.com/en/olaremara
+
+Description: Ultra-luxury lodge with private villas, exclusive game drives, and exceptional service for a high-end safari experience.
+
+
+Hotel Name: Lake Naivasha Resort
+
+Location: Naivasha
+
+Rating: 4.6/5
+
+Website: https://www.lakenaivasharesort.com
+
+Description: Lakeside resort offering comfortable rooms, boat rides, and easy access to Hell’s Gate National Park.
+
+
+Hotel Name: Enashipai Resort & Spa
+
+Location: Naivasha
+
+Rating: 4.8/5
+
+Website: https://www.enashipai.com
+
+Description: Luxury resort with spa services, safari excursions, and panoramic views of Lake Naivasha.
+
+
+Hotel Name: Naivasha Sopa Lodge
+
+Location: Naivasha
+
+Rating: 4.5/5
+
+Website: https://www.sopalodges.com/naivasha
+
+Description: Scenic lodge with spacious rooms, walking trails, and guided nature activities near the park.
+
+
+Hotel Name: Fishermans Camp
+
+Location: Lake Naivasha
+
+Rating: 4.6/5
+
+Website: https://www.fishermanscamp.com
+
+Description: Eco-lodge offering boat excursions, birdwatching, and easy access to the park for day trips and cycling safaris.
+
+
+Hotel Name: Lake Naivasha Resort
+
+Location: Naivasha town
+
+Rating: 4.6/5
+
+Website: https://www.lakenaivasharesort.com
+
+Description: Lakeside resort with boat excursions, fishing, birdwatching, and easy access to surrounding parks and attractions.
+
+
+Hotel Name: Naivasha Sopa Lodge
+
+Location: Naivasha outskirts
+
+Rating: 4.5/5
+
+Website: https://www.sopalodges.com/naivasha
+
+Description: Scenic lodge with walking trails, lakeside views, and guided nature and safari activities.
+
+
+Hotel Name: Peponi Hotel
+
+Location: Lamu Town
+
+Rating: 4.9/5
+
+Website: https://www.peponihotel.com
+
+Description: Boutique hotel in the heart of Lamu Old Town offering Swahili-style rooms and a rooftop terrace overlooking the Indian Ocean.
+
+
+Hotel Name: Lamu House Hotel
+
+Location: Lamu Town
+
+Rating: 4.7/5
+
+Website: https://www.lamuhouse.com
+
+Description: Elegant hotel with traditional architecture, cultural immersion, and easy access to historical sites and beaches.
+
+
+Hotel Name: Kijani Hotel
+
+Location: Lamu Town
+
+Rating: 4.6/5
+
+Website: https://www.kijanihotel.com
+
+Description: Cozy boutique hotel offering personalized service, Swahili décor, and proximity to the harbor and sandy streets.
+
+
+Hotel Name: The Majlis Resort (Manda Island)
+
+Location: Manda Island, Lamu Archipelago
+
+Rating: 4.8/5
+
+Website: https://www.themajlisresort.com
+
+Description: Luxury beachfront resort with private villas, water sports, and dhow excursions in the archipelago.
