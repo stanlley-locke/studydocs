@@ -1,0 +1,75 @@
+SCC 130 Introduction to Cyber Security
+
+Question One (30 Marks)
+a) Definitions:
+i. Cybercrime: Criminal activity using computers/internet (e.g., hacking, phishing).
+ii. Vulnerability: Flaw/weakness in a system that can be exploited by threats.
+iii. Countermeasure: Action/device/procedure that reduces threats/vulnerabilities.
+iv. Threat: Potential event that could cause harm to an information system.
+
+b) Challenges to strong cyber security posture:
+1. Human awareness (social engineering vulnerabilities).
+2. Budgetary constraints for advanced tools/experts.
+3. Evolving threat landscape (zero-day exploits).
+4. Legacy systems and complex infrastructure.
+
+c) Wireless security measures:
+1. Change default admin credentials.
+2. Use strong encryption (WPA3).
+3. Disable SSID broadcasting.
+4. Enable MAC address filtering.
+
+d) Password acquisition methods:
+1. Phishing (social engineering).
+2. Brute-force/Dictionary attacks.
+
+e) Secure website check:
+Look for "HTTPS" and the padlock icon in the browser address bar.
+
+Question Two (20 Marks)
+a) Attack types:
+1. DoS: Flooding server to disrupt service. Counter: Rate limiting/filtering.
+2. SQL Injection: Malicious code in input fields. Counter: Prepared statements.
+
+b) Security functional requirements:
+Authentication, Authorization, Accountability (Audit), Confidentiality.
+
+c) Design principles:
+Least Privilege, Defense in Depth, Fail-Safe Defaults, Economy of Mechanism (Simplicity).
+
+Question Three (20 Marks)
+a) Factors contributing to cybercrime:
+Anonymity of the internet, High profit/Low risk ratio, Cross-border jurisdiction issues.
+
+b) Online shopping safety:
+Use trusted/official sites, avoid public Wi-Fi for payments, check for HTTPS, use secure payment gateways (PayPal).
+
+c) Cyber Crime Act of Kenya 2018 examples:
+Unauthorized access (hacking), Cyber harassment, Computer fraud.
+
+Question Four (20 Marks)
+a) Malware and addressing:
+1. Virus: Antivirus software.
+2. Worm: Patching vulnerabilities and firewalls.
+3. Ransomware: Offsite backups and security updates.
+
+b) CIA Triad goals:
+1. Confidentiality: Protecting secrets (encryption).
+2. Integrity: Ensuring accuracy (hashing).
+3. Availability: Ensuring uptime (redundancy).
+
+c) Email security tips:
+Check sender address (spoofing), don't click suspicious links, enable 2FA, use encryption for attachments.
+
+Question Five (20 Marks)
+a) Security implementation elements:
+Policy, People (training), Process, Technology.
+
+b) Integrated security:
+Logical security is NOT enough; it must be integrated with Physical and Administrative security for true protection.
+
+c) Firewall function:
+Monitoring and controlling network traffic based on security rules.
+
+d) Trojan Horse vs Ransomware:
+Trojan is deceptive software to gain access; Ransomware encrypts files to demand payment.

@@ -1,0 +1,3331 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+  <head> 
+    <meta charset="utf-8" />
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-16319577-1"></script>
+<script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments)};gtag("js", new Date());gtag("set", "developer_id.dMDhkMT", true);gtag("config", "UA-16319577-1", {"groups":"default","anonymize_ip":true,"allow_ad_personalization_signals":false,"page_path":"/404.html?page=" + document.location.pathname + document.location.search + "&from=" + document.referrer});</script>
+<link rel="canonical" href="https://uou.ac.in/" />
+<link rel="shortlink" href="https://uou.ac.in/" />
+<meta name="Generator" content="Drupal 10 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="alternate" hreflang="en" href="https://uou.ac.in/" />
+<link rel="alternate" hreflang="hi" href="https://uou.ac.in/hi" />
+<link rel="icon" href="/sites/default/files/uou_small.png" type="image/png" />
+
+    <title>UOU | Uttarakhand Open University</title>
+    <link rel="stylesheet" media="all" href="/core/modules/system/css/components/align.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/fieldgroup.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/container-inline.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/clearfix.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/details.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/hidden.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/item-list.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/js.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/nowrap.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/position-container.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/reset-appearance.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/resize.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-counter.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-counters.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/system-status-report-general-info.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/system/css/components/tablesort.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/misc/components/progress.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/misc/components/ajax-progress.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/core/modules/views/css/views.module.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/modules/views_slideshow/modules/views_slideshow_cycle/css/views_slideshow_cycle.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/modules/colorbox/styles/default/colorbox_style.css?tar8pn" />
+<link rel="stylesheet" media="all" href="https://use.fontawesome.com/releases/v5.13.1/css/all.css" />
+<link rel="stylesheet" media="all" href="https://use.fontawesome.com/releases/v5.13.1/css/v4-shims.css" />
+<link rel="stylesheet" media="all" href="/core/modules/layout_discovery/layouts/onecol/onecol.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/modules/quicktabs/css/quicktabs.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/modules/quicktabs/css/on-the-gray.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/modules/gavias_sliderlayer/vendor/revolution/css/settings.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/modules/gavias_content_builder/dist/css/frontend.css?tar8pn" />
+<link rel="stylesheet" media="all" href="//fonts.googleapis.com/css?family=Roboto:300,400,500,700,900" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/css/sliderlayer.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/css/font-awesome/css/all.min.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/css/icon.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/css/animate.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/vendor/owl-carousel/assets/owl.carousel.min.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/vendor/owl-carousel/assets/owl.theme.default.min.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/vendor/prettyphoto/css/prettyPhoto.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/vendor/ytplayer/css/jquery.mb.YTPlayer.min.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/vendor/magnific/magnific-popup.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/vendor/slick/slick.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/css/bootstrap.css?tar8pn" />
+<link rel="stylesheet" media="all" href="/themes/uouhld/css/template.css?tar8pn" />
+
+
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"","currentPathIsAdmin":false,"isFront":true,"currentLanguage":"en"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJyFkWFuwyAMhS9EgrRb7BTIgJN4JVjFkIzbj2bNlqWt9gfZn595NjgOnCx_ao8DlJCVuwNDMVBEfcrVwDHDisIz6kPcr2hvqfwr6GWiWY2wEIhxjWDMxhYKHpN-jnsQwdY5pI37vXsA5zmR_pv2cqHY7_ucpYEthE5ybduMe1UCNZsA9XeEA3q0Zx4DGogQaiYn-gxU6-OSjSdxvGCqmiO2l1TXQu6SwUoDXZ6wGxPUA_2JlFTJOGsLgmohXEVvZz-zL-GOvoeUiVf9cS3Nxkw3t_ft8R4kK_kRc_vHgc8146oLuF-yJa8kwvHtRe0p_QIaV_MY","theme":"gavias_facdori","theme_token":null},"ajaxTrustedUrl":{"\/search\/node":true},"colorbox":{"transition":"elastic","speed":350,"opacity":0.85,"slideshow":false,"slideshowAuto":true,"slideshowSpeed":2500,"slideshowStart":"start slideshow","slideshowStop":"stop slideshow","current":"{current} of {total}","previous":"\u00ab Prev","next":"Next \u00bb","close":"Close","overlayClose":true,"returnFocus":true,"maxWidth":"98%","maxHeight":"98%","initialWidth":"300","initialHeight":"250","fixed":true,"scrolling":true,"mobiledetect":true,"mobiledevicewidth":"480px"},"google_analytics":{"account":"UA-16319577-1","trackOutbound":true,"trackMailto":true,"trackTel":true,"trackDownload":true,"trackDownloadExtensions":"7z|aac|arc|arj|asf|asx|avi|bin|csv|doc(x|m)?|dot(x|m)?|exe|flv|gif|gz|gzip|hqx|jar|jpe?g|js|mp(2|3|4|e?g)|mov(ie)?|msi|msp|pdf|phps|png|ppt(x|m)?|pot(x|m)?|pps(x|m)?|ppam|sld(x|m)?|thmx|qtm?|ra(m|r)?|sea|sit|tar|tgz|torrent|txt|wav|wma|wmv|wpd|xls(x|m|b)?|xlt(x|m)|xlam|xml|z|zip","trackColorbox":true},"quicktabs":{"qt_home_tabs":{"tabs":[{"title":"Announcements","weight":-10,"type":"block_content","content":{"qtabs_content":{"options":{"machine_name":"crs"}},"node_content":{"options":{"nid":"","view_mode":"full","hide_title":true}},"view_content":{"options":{"vid":"academic_calendar","display":"default","args":""}},"block_content":{"options":{"bid":"views_block:announcement-block_1","block_title":"","display_title":false}}},"tab_page":0},{"title":"Admission ","weight":-9,"type":"block_content","content":{"qtabs_content":{"options":{"machine_name":"crs"}},"node_content":{"options":{"nid":"","view_mode":"full","hide_title":true}},"view_content":{"options":{"vid":"admissions","display":"default","args":""}},"block_content":{"options":{"bid":"views_block:admissions-block_1","block_title":"","display_title":false}}},"tab_page":1},{"title":"Exam","weight":-8,"type":"block_content","content":{"qtabs_content":{"options":{"machine_name":"crs"}},"node_content":{"options":{"nid":"","view_mode":"full","hide_title":true}},"view_content":{"options":{"vid":"academic_calendar","display":"default","args":""}},"block_content":{"options":{"bid":"views_block:exam-block_1","block_title":"","display_title":false}}},"tab_page":2},{"title":"Workshops","weight":0,"type":"block_content","content":{"qtabs_content":{"options":{"machine_name":"crs"}},"node_content":{"options":{"nid":"","view_mode":"full","hide_title":true}},"view_content":{"options":{"vid":"academic_calendar","display":"default","args":""}},"block_content":{"options":{"bid":"views_block:workshop-block_1","block_title":"","display_title":false}}},"tab_page":3}]}},"viewsSlideshowCycle":{"#views_slideshow_cycle_main_news_ticker-block_1":{"num_divs":10,"id_prefix":"#views_slideshow_cycle_main_","div_prefix":"#views_slideshow_cycle_div_","vss_id":"news_ticker-block_1","effect":"scrollLeft","transition_advanced":1,"timeout":4000,"speed":600,"delay":0,"sync":1,"random":0,"pause":1,"pause_on_click":0,"action_advanced":0,"start_paused":0,"remember_slide":0,"remember_slide_days":1,"pause_in_middle":0,"pause_when_hidden":0,"pause_when_hidden_type":"full","amount_allowed_visible":"","nowrap":0,"fixed_height":1,"items_per_slide":1,"items_per_slide_first":0,"items_per_slide_first_number":1,"wait_for_image_load":1,"wait_for_image_load_timeout":3000,"cleartype":0,"cleartypenobg":0,"advanced_options":"{}","advanced_options_choices":0,"advanced_options_entry":""}},"viewsSlideshow":{"news_ticker-block_1":{"methods":{"goToSlide":["viewsSlideshowPager","viewsSlideshowSlideCounter","viewsSlideshowCycle"],"nextSlide":["viewsSlideshowPager","viewsSlideshowSlideCounter","viewsSlideshowCycle"],"pause":["viewsSlideshowControls","viewsSlideshowCycle"],"play":["viewsSlideshowControls","viewsSlideshowCycle"],"previousSlide":["viewsSlideshowPager","viewsSlideshowSlideCounter","viewsSlideshowCycle"],"transitionBegin":["viewsSlideshowPager","viewsSlideshowSlideCounter"],"transitionEnd":[]},"paused":0}},"user":{"uid":0,"permissionsHash":"f9287929a0812fcc15cd39fbbd712b9a65b61c5a1263ca7a025a3c53b02e76d5"}}</script>
+<script src="/core/assets/vendor/jquery/jquery.min.js?v=3.7.1"></script>
+<script src="/core/misc/drupalSettingsLoader.js?v=10.3.6"></script>
+<script src="/core/misc/drupal.js?v=10.3.6"></script>
+<script src="/core/misc/drupal.init.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/jquery-migrate.min.js?v=10.3.6"></script>
+<script src="/themes/uouhld/js/bootstrap.js?v=10.3.6"></script>
+<script src="/themes/uouhld/js/imagesloader.min.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/jquery.easing.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/jquery.appear.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/jquery.easypiechart.min.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/owl-carousel/owl.carousel.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/waypoint.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/count-to.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/masonry.pkgd.min.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/isotope.pkgd.min.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/aos.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/prettyphoto/js/jquery.prettyPhoto.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/ytplayer/js/jquery.mb.YTPlayer.min.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/jquery.typer/src/jquery.typer.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/magnific/jquery.magnific-popup.min.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/quotes_rotator/js/modernizr.custom.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/quotes_rotator/js/jquery.cbpQTRotator.min.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/jquery.nicescroll.min.js?v=10.3.6"></script>
+<script src="/themes/uouhld/vendor/slick/slick.min.js?v=10.3.6"></script>
+<script src="/themes/uouhld/js/main.js?v=10.3.6"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.tools.min.js?v=1.x"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/jquery.themepunch.revolution.min.js?v=1.x"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.actions.min.js?v=1.x"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.carousel.min.js?v=1.x"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.kenburn.min.js?v=1.x"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.layeranimation.min.js?v=1.x"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.migration.min.js?v=1.x"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.navigation.min.js?v=1.x"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.parallax.min.js?v=1.x"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.slideanims.min.js?v=1.x"></script>
+<script src="/modules/gavias_sliderlayer/vendor/revolution/js/extensions/revolution.extension.video.min.js?v=1.x"></script>
+
+
+    <link rel="stylesheet" href="https://uou.ac.in/themes/uouhld/css/custom.css" media="screen" />
+    <link rel="stylesheet" href="https://uou.ac.in/themes/uouhld/css/update.css" media="screen" />
+
+    
+
+          <style type="text/css">
+        header.header-2 .header-main {padding: 2px 0;background: #fff;}body {margin: 0;font-family: "Open Sans",sans-serif;font-size: 0.95rem;font-weight: 400;line-height: 1.8;color: #2e2e2e;text-align: left;background-color: #fff;}.page-title{font-size:24px;line-height:32px;}.before_content{color: #fff;background: #f3f3f3;padding: 15px 0 6px 0;}#content{ margin:1px 0;}#footer {color: #b1bec5;background: #333538;}#footer .footer-top {background: #282828;padding: 20px 0;}.quick-side-icon .qicon {font-size: 20px;line-height: 34px;color: #fff;display: block;background: #00aeef;}.nav-tabs > li.active > a, .nav-tabs > li > a.active {color: #fff;background: #2e3192;}.nav-tabs > li > a:hover{color: #FFAA01;background: #fffdd6;}h4, .h4 {font-size: 18px;line-height:25px;}#footer .footer-center {padding: 40px 0 40px;}ul {margin: 0;padding-left: 20px;}.topbar .topbar-left {background: #f3f3f3;color: #000;padding: 5px;text-align: left;}.topbar .topbar-right {background: #f3f3f3;padding: 5px 0;position: relative;text-align: right;}.topbar {background: #f3f3f3;color: #000;padding: 0;overflow: hidden;}.topbar .topbar-right:after {content: '';width: 1000px;height: 100%;background: #f3f3f3;position: absolute;left: 100%;top: 0;z-index: 9;}header.header-2 .main-menu {background: #2e3192;}.sidebar .block {background: #F3F3F3;padding: 30px 15px;}@media (min-width: 992px){.navigation .gva_menu > li > a {display: block;position: relative;font-size: 14px;font-weight: 500;padding: 40px 7px;-webkit-transition: all 0.35s;transition: all 0.35s;-moz-transition: all 0.35s;-ms-transition: all 0.35s;text-align: center;text-transform: uppercase;color: #fff;letter-spacing: 0.6px;}}@media (min-width: 992px){header.header-2 .main-menu .navigation .gva_menu > li > a {position: relative;padding-top: 15px;padding-bottom: 15px;}}@media (min-width: 992px){.navigation .gva_menu .sub-menu {top: 106%;position: absolute;min-width: 280px;background-color: #f3f3f3;z-index: 999;left: 0;padding: 15px 20px 10px;visibility: hidden;opacity: 0;filter: alpha(opacity=0);-webkit-transition: all 0.2s ease-out;transition: all 0.2s ease-out;-moz-transition: all 0.2s ease-out;-ms-transition: all 0.2s ease-out;-webkit-box-shadow: 0px 4px 4px 1px rgba(0, 0, 0, 0.2);box-shadow: 0px 4px 4px 1px rgba(0, 0, 0, 0.2);-webkit-transform: rotateX(-90deg);transform: rotateX(-90deg);-webkit-transform-origin: 0 0;transform-origin: 0 0;}}@media (min-width: 992px){.navigation .gva_menu .sub-menu > li > a {display: block;line-height: 22px;text-decoration: none;font-size: 14px;font-weight: 400;text-transform: capitalize;-webkit-transition: all 0.2s ease-out;transition: all 0.2s ease-out;-moz-transition: all 0.2s ease-out;-ms-transition: all 0.2s ease-out;position: relative;color: #2e3192;}.whatsnewblock{ background:#caedfd;padding:10px; }}.quick-side-icon .qicon {font-size: 20px;line-height: 34px;color: #fff;display: block;}.gva-search-region .icon {font-size: 14px;color: #fff;}.topbar .topbar-left a {color: #2e3192;}.topbar .topbar-content-inner .topbar-content a {text-decoration: none; color: #2e3192;}.whatsnew{background:#00aeef;padding:10px;color:#fff;border-bottom: 0px solid #E7B60D;}.news-item1 li {padding: 4px 4px 4px 5px;margin: 0px;border-bottom: 1px dotted #555;list-style:none; font-size:14px;}.impdatesbox {width: 100%;float:left;margin-bottom:10px;}.impdates { margin-top:0px; background-color:#fff}.square-content{padding:10px;color:#fff;background:#006666;width:20%;float:left;}.impcont{background:#E5E5E5;float:left;width:80%;padding:10px;min-height: 70px;}.square-content2{padding:10px;color:#fff;background:#781FDA;width:20%;float:left;}.item-list ul li.view-list-item {margin: 0 0 6px;overflow: hidden;list-style-type: none;border-bottom: 1px dashed;}.ui-widget-header {border-top:0px;border-left:0px;border-right:0px;border-bottom: 1px solid #dddddd;background: #fff;color: #333333;font-weight: bold;}.ui-state-active, .ui-widget-content .ui-state-active, .ui-widget-header .ui-state-active, a.ui-button:active, .ui-button:active, .ui-button.ui-state-active:hover {border: 1px solid #00aeef;background: #00aeef;font-weight: normal;color: #ffffff;font-size:15px;}.ui-tabs .ui-tabs-nav .ui-tabs-anchor {float: left;padding: 10px 25px;text-decoration: none;}.more-link {text-align: center;margin-top: 10px;float: right;}.more-link a {background: #FFAA01;color: #002c42;overflow: hidden;-webkit-transition: all 0.3s;transition: all 0.3s;-moz-transition: all 0.3s;-ms-transition: all 0.3s;font-size: 12px;font-weight: 500;padding: 0 30px;position: relative;display: inline-block;line-height: 30px;z-index: 1;text-transform: capitalize;border: none;}.gbb-row .bb-inner.padding-small {padding-top: 20px;padding-bottom: 20px;}.sservice-icon {width: 60px;height: 40px;float: left;font-size: 11px;line-height: 1;padding-top: 6px;text-align: center;}.boxshadows{box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);margin:10px 0 10px 0;padding:10px 5px 10px 0;}.footer-social-icons {width: 350px;display:block;margin: 0 auto;}.social-icon {color: #fff;}ul.social-icons {margin-top: 10px;}.social-icons li {vertical-align: top;display: inline;height: 100px;}.social-icons a {color: #fff;text-decoration: none;}.fa-facebook {padding:6px 11px;-o-transition:.5s;-ms-transition:.5s;-moz-transition:.5s;-webkit-transition:.5s;transition: .5s; background-color: #3b5997;color: #fff;}.fa-facebook:hover {background-color: #3d5b99;}.fa-twitter {padding:6px 7px;-o-transition:.5s;-ms-transition:.5s;-moz-transition:.5s;-webkit-transition:.5s;transition: .5s;background-color: #2ca9e1;color: #fff;}.fa-twitter:hover {background-color: #00aced;}.fa-rss {padding:10px 14px;-o-transition:.5s;-ms-transition:.5s;-moz-transition:.5s;-webkit-transition:.5s;transition: .5s;background-color: #322f30;}.fa-rss:hover {background-color: #eb8231;}.fa-youtube {padding:10px 14px;-o-transition:.5s;-ms-transition:.5s;-moz-transition:.5s;-webkit-transition:.5s;transition: .5s;background-color: #322f30;}.fa-youtube:hover {background-color: #e64a41;}.fa-google-play {padding:6px 7px;-o-transition:.5s;-ms-transition:.5s;-moz-transition:.5s;-webkit-transition:.5s;transition: .5s;background-color: #04b254;color:#fff;}.fa-linkedin:hover {background-color: #0073a4;}.fa-github {padding:10px 14px;-o-transition:.5s;-ms-transition:.5s;-moz-transition:.5s;-webkit-transition:.5s;transition: .5s;background-color: #322f30;}.fa-github:hover {background-color: #5a32a3;}ul.footer-links li::before {content: "\f061";font-family: "FontAwesome";padding: 0 10px 0 0;}.boxshadowsg{box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);margin:10px 0 10px 0;padding:10px 5px 10px 5px;background:#fff;text-align:center;}@media (min-width: 992px){.navigation .gva_menu .megamenu > .sub-menu > li > a, .navigation .gva_menu .gva-mega-menu > .sub-menu > li > a {display: block;font-size: 14px;color: #2e3192;font-weight: 400;text-transform: capitalize;padding: 0 0 5px;margin-bottom: 5px;border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;position: relative;}.navigation .gva_menu .sub-menu > li > a:hover, .navigation .gva_menu .sub-menu > li > a:focus, .navigation .gva_menu .sub-menu > li > a:active {color: #FFAA01;}}.form-email {line-height: 50px;padding: 0 10px;border: 0 !important;}table {margin: 10px 0;padding: 0;width: 100%;}table.sticky-header {z-index: 10;}table, thead, tbody, tr, th, td {border-color: #ccc;}table, td, th {vertical-align: middle;}caption, th, td {text-align: left;}thead tr {background-color: #e5e5e5;font-weight: 700;}td, th {border-bottom: 0 none;margin: 0;padding: 5px 7px;}th {text-align: inherit;background: #2e3192;color: #fff;}tbody tr {border-top: 1px solid #ccc;}tr.odd {background: #fff none repeat scroll 0 0;}tr.info, tr.even, tr:nth-child(2n+2) {background-color: #f5f5f5;border-bottom: 0 none;}tr.odd td.active {background-color: #eee;}tr.even td.active {background-color: #ebebeb;}.boxshadowsg1{box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.1), 0 6px 20px 0 rgba(0, 0, 0, 0.1);margin:10px 0 10px 0;padding:10px;background:#fff;}.boxnpage{background:#f3f3f3;padding:15px;margin:15px;min-height:400px;}.imgborderb{border: 1px solid #ddd; border-radius: 4px; padding: 2px;}.photosa {display: block;float: left;padding: 4px;margin-right: 10px;margin-bottom: 7px;opacity: 1;-webkit-transition: all 0.3s linear;-moz-transition: all 0.3s linear;transition: all 0.3s linear;}.photosa:hover {opacity: 0.75;}.photosa img {border: 6px solid #e1d9ec;} @media (min-width: 1440px) {.whatsnewblock{ background:#caedfd;padding:10px;min-height:340px;}} @media (min-width: 1366px) {.whatsnewblock{ background:#caedfd;padding:10px;min-height:330px;}}.fa-file-pdf:before {content: "\f1c1";color: #c50606;}.menu-bar span {display: block;width: 24px;height: 2px;background-color: #fff;position: absolute;left: 0;right: 0;margin: auto;-webkit-transition: all 0.35s;transition: all 0.35s;-moz-transition: all 0.35s;-ms-transition: all 0.35s;}@media (max-width: 767.98px) {.gva-search-region .icon {color: #fff !important; } }.colorfoo {float: left;width: 20px;height: 20px;margin: 5px;border: 1px solid rgba(0, 0, 0, .2);}.cblue {background: #13b4ff;}.cpurple {background: #433185;}.cwine {background: #ae163e;}.cred {background: #b91324;}.cgreen {background: #1ed757;}.corange {background: #e19b05;}#block-calendarnotes{background:#ffffff;}h1, h2, h3, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {text-transform: none;}.modalDialog {position: fixed;font-family: Arial, Helvetica, sans-serif;top: 0;right: 0;bottom: 0;left: 0;background: rgba(0, 0, 0, 0.8);z-index: 99999;opacity: 1;-webkit-transition: opacity 400ms ease-in;-moz-transition: opacity 400ms ease-in;transition: opacity 400ms ease-in;pointer-events: auto;}.modalDialog:target {opacity: 0;pointer-events: none;}.modalDialog > div {width: 650px;position: relative;margin: 4% auto;padding: 20px 20px 20px 20px;border-radius: 10px;background: #fff;background: -moz-linear-gradient(#fff, #fff);background: -webkit-linear-gradient(#fff, #fff);background: -o-linear-gradient(#fff, #fff);}.close {background: #606061;color: #FFFFFF;line-height: 25px;position: absolute;right: -12px;text-align: center;top: -10px;width: 24px;text-decoration: none;font-weight: bold;-webkit-border-radius: 12px;-moz-border-radius: 12px;border-radius: 12px;-moz-box-shadow: 1px 1px 3px #000;-webkit-box-shadow: 1px 1px 3px #000;box-shadow: 1px 1px 3px #000;}.close:hover {background: #00d9ff;} @media (max-width: 767.98px) {.modalDialog > div {width: 300px;position: relative;margin: 10% auto;padding: 20px 20px 20px 20px;border-radius: 10px;background: #fff;background: -moz-linear-gradient(#fff, #fff);background: -webkit-linear-gradient(#fff, #fff);background: -o-linear-gradient(#fff, #fff);}}.buttonn {background-color: #4CAF50; border: none;color: white;padding: 12px 32px;text-align: center;text-decoration: none;display: inline-block;font-size: 16px;margin: 4px 2px;transition-duration: 0.4s;cursor: pointer;}.buttonn1 {background-color: white; color: black; border: 2px solid #4CAF50;}.buttonn1:hover {background-color: #4CAF50;color: white;}.buttonn2 {background-color: white; color: black; border: 2px solid #008CBA;}.buttonn2:hover {background-color: #008CBA;color: white;}.buttonn3 {background-color: white; color: black; border: 2px solid #f44336;}.buttonn3:hover {background-color: #f44336;color: white;}.vlblue {border-left: 1px solid #00aeef;height: 150px;position: absolute;left: 5%;margin-left: -3px;top: 0;}.buttonn11 {border: 1px solid;padding: 12px 10px;text-align: center;text-decoration: none;display: inline-block;font-size: 16px;margin: 4px 2px;transition-duration: 0.4s;cursor: pointer;}.bgplacement{padding:10px;}.fa-video{color:red;}.post-content .post-title {padding: 15px;margin: 0 0 0px;line-height: 1.5;font-weight: 600;font-size: 18px;text-transform: capitalize;display: block;box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;}.button90--hyperion {font-family: input-mono-narrow, monospace;font-weight: 500;padding: 1rem 1.5rem;border: 1px solid #000;overflow: hidden;color: #fff;}.button90 {pointer-events: auto;cursor: pointer;background: #2d97c1;border: none;padding: 1.5rem 3rem;margin: 0;font-family: inherit;font-size: inherit;position: relative;display: inline-block;}.social-iconsf{padding:20px 0;text-align: left;}.social-iconsf a{color:#fff;line-height:30px;font-size:30px;margin: 0 5px;text-decoration:none;}.social-iconsf a i{line-height:30px;font-size:30px;-webkit-transition: all 200ms ease-in;-webkit-transform: scale(1); -ms-transition: all 200ms ease-in;-ms-transform: scale(1); -moz-transition: all 200ms ease-in;-moz-transform: scale(1);transition: all 200ms ease-in;transform: scale(1);}.social-iconsf a:hover i{box-shadow: 0px 0px 150px #000000;z-index: 2;-webkit-transition: all 200ms ease-in;-webkit-transform: scale(1.5);-ms-transition: all 200ms ease-in;-ms-transform: scale(1.5); -moz-transition: all 200ms ease-in;-moz-transform: scale(1.5);transition: all 200ms ease-in;transform: scale(1.5);}@media (max-width: 550px) {.topbar .topbar-right {display: block;}} .gmenuhi > li > a {display: block;position: relative;font-size: 18px;font-weight: 500;padding: 40px 7px;padding-top: 40px;padding-bottom: 40px;-webkit-transition: all 0.35s;transition: all 0.35s;-moz-transition: all 0.35s;-ms-transition: all 0.35s;text-align: center;text-transform: uppercase;color: #fff;letter-spacing: 0.6px;}}.info-box {max-width: 600px;margin: 20px auto;border: 1px solid #ddd;font-family: 'Noto Sans Devanagari', Arial, sans-serif;}.info-heading {background-color: #c62828;color: #ffffff;padding: 5px 6px;font-size: 18px;font-weight: 700;text-align: center;}.info-content {background-color: #ffffff;padding: 5px 5px;font-size: 15px;line-height: 1.7;color: #333;margin-bottom: 10px;}.info-content p {margin: 6px 0;}.alumni-tab {position: fixed;right: 0;top: 50%;transform: translateY(-50%) rotate(-90deg);transform-origin: right bottom;background-color: #004a99; color: white;padding: 15px 20px;border-radius: 5px 5px 0 0;z-index: 1000;box-shadow: -2px 0 5px rgba(0,0,0,0.2);text-decoration: none;}.alumni-tab a {color: #ffffff;text-decoration: none;font-weight: bold;transition: color 0.25s ease, background-color 0.25s ease;animation: alumni-blink 1.5s infinite; }.alumni-tab a:hover,.alumni-tab a:focus {color: #ffdddd;text-decoration: none;outline: none;animation: none; }.alumni-tab a:visited {color: #f2f2f2;}.alumni-tab a:active {color: #ffffff;}@keyframes alumni-blink {0% { opacity: 1; }50%{ opacity: 0.4; }100% { opacity: 1; }}.alumni-table-wrapper {background-color: #f0f8ff;padding: 15px;overflow-x: auto; }.alumni-table-wrapper h3 {text-align: center;margin-bottom: 15px;color: #003366;}.alumni-table {width: 100%;border-collapse: collapse;font-size: 14px;background-color: #ffffff;}.alumni-table th,.alumni-table td {border: 1px solid #c9ddf2;padding: 8px 10px;vertical-align: top;text-align: left;}.alumni-table th {background-color: #d9ecff;font-weight: bold;text-align: center;}.alumni-table tr:nth-child(even) {background-color: #f7fbff;}.alumni-table tr:hover {background-color: #eef6ff;}.alumni-table a {color: #003366;text-decoration: none;}.alumni-table a:hover {text-decoration: underline;}.phd-action-buttons {display: flex;gap: 20px;justify-content: center;flex-wrap: wrap;margin: 30px 0;}.phd-btn {display: inline-flex;align-items: center;justify-content: center;min-width: 260px;padding: 14px 22px;font-size: 15px;font-weight: 600;text-decoration: none;color: #ffffff;border-radius: 8px;transition: all 0.3s ease;position: relative;overflow: hidden;}.phd-btn::before {content: "";position: absolute;left: -100%;top: 0;width: 100%;height: 100%;background: rgba(255,255,255,0.2);transition: left 0.4s ease;}.phd-btn:hover::before {left: 0;}.phd-btn:hover {transform: translateY(-4px);box-shadow: 0 10px 22px rgba(0,0,0,0.2);}.phd-btn.brochure {background: linear-gradient(135deg, #0066cc, #003366);}.phd-btn.guidelines {background: linear-gradient(135deg, #2e7d32, #1b5e20);}.phd-btn.seats {background: linear-gradient(135deg, #b71c1c, #7f0000);}@media (max-width: 768px) {.phd-btn {width: 100%;min-width: unset;font-size: 14px;padding: 12px 18px;}}
+      </style>
+    
+          <style class="customize"></style>
+    
+  </head>
+
+  
+  <body class="gavias-content-builder layout-no-sidebars wide frontpage node--type-page">
+
+    <a href="#main-content" class="visually-hidden focusable">
+      Skip to main content
+    </a>
+
+      
+
+    
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    <div class="gva-body-wrapper">
+	<div class="body-page gva-body-page">
+	   <header id="header" class="header-2">
+  
+      <div class="topbar">
+      <div class="topbar-inner">
+        <div class="container">
+          <div class="row">
+            
+                          <div class="col-lg-6 col-sm-12 topbar-left">
+                <div class="topbar-content">  <div>
+    <div id="block-gavias-facdori-topmenu-2" class="block block-block-content block-block-content8bb54114-3439-43ec-9e1d-a0e9c0bd55ca no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="topmenu"><a href="https://uou.ac.in/latest-updates">Latest Updates</a> | <a href="http://elearning.uou.ac.in">E-learning</a> | <a href="https://online.uou.ac.in/StudentCorner.aspx">Online Forms</a> | <a href="https://online.uou.ac.in"><img style="margin-top:6px;" src="https://uou.ac.in/sites/default/files/inline-images/new.gif" width="28" height="11"> Online Admission</a> | <a href="https://oneview.uou.ac.in/">Student One View</a></div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+</div>
+              </div>  
+            
+            <div class="col-lg-6 col-sm-12 topbar-right">
+              <div class="topbar-content-inner clearfix"> 
+                <div class="topbar-content">  <div>
+    <div id="block-gavias-facdori-socialmedia-2" class="block block-block-content block-block-contente2360173-ece3-4ba6-92f5-bcfa387f724f no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="hmblock" style="float:left"><a href="/crs"><img alt="internet radio" height="30px" width="30px" src="/sites/default/files/inline-images/hellohaldwani.png"  /> Hello Haldwani</a></div>
+<div class="footer-social-icons">
+    <ul class="social-icons">
+  <li><a href="https://play.google.com/store/apps/details?id=com.app.uouhellohaldwani&hl=en_IN" class="social-icon"> <i class="fab fa-google-play"></i></a></li>
+        <li><a href="https://www.facebook.com/uoulive" class="social-icon"> <i class="fa fa-facebook"></i></a></li>
+        <li><a href="https://twitter.com/uoulive" class="social-icon"> <i class="fa fa-twitter"></i></a></li>
+<script src="https://apis.google.com/js/platform.js"></script>
+<div class="g-ytsubscribe" data-channel="uoulive" data-count="default" data-layout="default">&nbsp;</div>
+<a href="https://uou.ac.in">EN</a> | <a href="https://uou.ac.in/hi"> हिंदी</a>
+</div>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+</div>
+              </div>  
+            </div>
+
+          </div>   
+        </div>
+      </div>
+    </div>
+  
+            
+
+  <div class="header-main">
+    <div class="container">
+      <div class="header-inner clearfix">
+        <div class="row">
+          <div class="col-md-4 col-sm-4 col-xs-4 branding">
+                            <div>
+    <div id="block-gavias-facdori-logoname" class="block block-block-content block-block-content18f19e59-5d93-4b80-8792-c237a16b6d94 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div style="float:left;margin-top:6px;">
+<div style="float:left;margin-right:4px"><a href="https://uou.ac.in"><img alt="uou" data-entity-type="file" data-entity-uuid="486a677a-bf02-4c8e-8eba-ba4fc6b3b9d9" height="84" src="/sites/default/files/inline-images/uou_small.png" width="84" class="align-left" loading="lazy"></a></div>
+
+<div style="float:left;">
+<div style="line-height:22px;font-size:16px;color:#2e3192;"><strong>UTTARAKHAND OPEN UNIVERSITY</strong></div>
+
+<div style="line-height:22px;font-size:18px;color:#000;"><strong>उत्तराखण्ड मुक्त विश्‍वविद्यालय</strong></div>
+
+<div style="font-size:9px;line-height:10px;">Established in 2005 by an act of&nbsp;<a href="http://ua.nic.in/uk.gov.in/details/view/107-universites---institutes">Uttarakhand&nbsp;</a>Legislative Assembly&nbsp;<br>
+Recognized by&nbsp;<a href="http://www.ugc.ac.in/stateuniversitylist.aspx?id=34&amp;Unitype=2">UG</a><a href="https://uou.ac.in/system/files/ugc_recogni.pdf">C</a>,&nbsp;<a href="http://www.ugc.ac.in/deb/sou.html">DEB</a>, listed in&nbsp;<a href="http://www.aiuweb.org/Members/MembersU.asp">AIU</a></div>
+</div>
+</div>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+                      </div>
+          <div class="col-md-5 col-sm-5 col-xs-5 right-header">
+                            <div>
+    <div id="block-headerright" class="block block-block-content block-block-contentadec947a-36b0-4d68-beac-ded7bfb9035c no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="header-infos-carousel owl-carousel">
+    <div class="item">
+        <div class="header-info">
+            <div class="header-icon"><span class="fas fa-clipboard-list">&nbsp;</span></div>
+            <div class="content-inner"><a href="https://online.uou.ac.in">
+				<div class="title">Online Admission</div>
+				<div class="desc">Click here</div></a>
+			</div>
+		</div>
+    </div>
+
+    <div class="item">
+        <div class="header-info">
+            <div class="header-icon"><span class="fas fa-edit">&nbsp;</span></div>
+            <div class="content-inner"><a href="/exam-dept">
+				<div class="title">Exam</div></a>
+	<div class="desc">Click here</div>
+						</div>
+		</div>
+    </div>
+	
+     <div class="item">
+        <div class="header-info">
+            <div class="header-icon"><span class="fas fa-users">&nbsp;</span></div>
+            <div class="content-inner"><a href="/alumni">
+				<div class="title">Alumni Association</div>
+				<div class="desc">Register now</div></a>
+			</div>
+		</div>
+    </div>
+
+     <div class="item">
+        <div class="header-info">
+            <div class="header-icon"><span class="fas fa-bell">&nbsp;</span></div>
+            <div class="content-inner"><a href="/announcement">
+				<div class="title">Announcement</div>
+				<div class="desc">Latest Updated</div></a>
+			</div>
+		</div>
+    </div>
+  <div class="item">
+        <div class="header-info">
+            <div class="header-icon"><span class="fas fa-video">&nbsp;</span></div>
+            <div class="content-inner"><a href="/video">
+				<div class="title">Video Lectures</div>
+				<div class="desc">Click here</div></a>
+			</div>
+		</div>
+    </div>
+</div>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+                      </div>
+		   <div class="col-md-3 col-sm-3 col-xs-1 right-header">
+                            <div>
+    <div id="block-naac" class="block block-block-content block-block-contentb7be5fb7-339e-485c-81ea-2821b463ca12 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><img alt="naac" height="93" src="https://uou.ac.in/sites/default/files/2025-05/ugc-12b.png" width="100%" loading="lazy"></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+                      </div>
+        </div>  
+      </div>
+    </div>  
+  </div>
+
+  <div class="main-menu gv-sticky-menu">
+    <div class="container header-content-layout">
+      <div class="header-main-inner p-relative">
+        <div class="row">
+          <div class="col-md-12 col-sm-12 col-xs-12 p-static">
+            <div class="area-main-menu">
+              <div class="area-inner">
+                <div class="gva-offcanvas-mobile">
+                  <div class="close-offcanvas hidden"><i class="fa fa-times"></i></div>
+                                        <div>
+    <nav aria-labelledby="block-gavias-facdori-main-menu-menu" id="block-gavias-facdori-main-menu" class="block block-menu navigation menu--main">
+          
+  
+  <h2  class="visually-hidden block-title block-title" id="block-gavias-facdori-main-menu-menu"><span>Main navigation</span></h2>
+  
+  <div class="block-content">
+                 
+<div class="gva-navigation">
+
+              <ul  class="clearfix gva_menu gva_menu_main">
+      
+                              
+            <li  class="menu-item">
+        <a href="/">          Home        </a>
+          
+              </li>
+                          
+            <li  class="menu-item menu-item--expanded ">
+        <a href="">          Administration<span class="icaret nav-plus fas fa-chevron-down"></span>        </a>
+          
+                      <ul class="menu sub-menu">
+                              
+            <li  class="menu-item">
+        <a href="/vc">          The Vice Chancellor        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/finance-controller">          The Finance Controller        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/registrar">          The Registrar        </a>
+          
+              </li>
+        </ul>
+        </li>
+                         
+         
+                  
+            <li  class="menu-item menu-item--expanded  gva-mega-menu megamenu menu-grid menu-columns-2">
+        <a href="">          About<span class="icaret nav-plus fas fa-chevron-down"></span>        </a>
+          
+                      <ul class="menu sub-menu">
+                              
+            <li  class="menu-item">
+        <a href="/book/uttarakhand-open-university">          About Us        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/chancellor">          The Chancellor        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/executive-council">          Executive Council        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/academic-council">          Academic Council        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/planning-board-0">          Planning Board        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/people">          People        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/vision">          Vision        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/mission">          Mission        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="https://uou.ac.in/organizational-structure">          Organizational Structure        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/core-values">          Core Values        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/book/objectives">          Objectives        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/thrust-area">          Thrust Area        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/infrastructure">          Infrastructure Details        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/book/act-statutes-and-ordinance">          Act &amp; Statutes        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/regulations">          Regulations        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/book/recognition-letters">          Recognition Letters        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/awards">          Awards and Recognitions        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/book/university-rules">          University Rules        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/book/university-song">          University Song        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/mou">          MOU&#039;s        </a>
+          
+              </li>
+        </ul>
+        </li>
+                         
+         
+                  
+            <li  class="menu-item menu-item--expanded  gva-mega-menu megamenu menu-grid menu-columns-2">
+        <a href="">          Schools<span class="icaret nav-plus fas fa-chevron-down"></span>        </a>
+          
+                      <ul class="menu sub-menu">
+                              
+            <li  class="menu-item">
+        <a href="/school/school-agriculture-development-studies">          School of Agriculture &amp; Development Studies        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-vocational-studies">          School of Vocational Studies        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-earth-and-environmental-science">          School of Earth and Environmental Science        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-tourism-hotel-management">          School of Tourism, Hospitality and Hotel Management        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-education">          School of Education        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-humanities">          School of Humanities        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-management-studies-commerce">          School of Management Studies &amp; Commerce        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-computer-sciences-information-technology">          School of Computer Sciences &amp; Information Technology        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-social-science">          School of Social Science        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-sciences">          School of Sciences        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-health-sciences">          School of Health Sciences        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-law">          School of Law        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-journalism-media-studies">          School of Journalism &amp; Media Studies        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/school/school-library-information-sciences">          School of Library &amp; Information Sciences        </a>
+          
+              </li>
+        </ul>
+        </li>
+                          
+            <li  class="menu-item menu-item--expanded">
+        <a href="">          Programmes<span class="icaret nav-plus fas fa-chevron-down"></span>        </a>
+          
+                      <ul class="menu sub-menu">
+                              
+            <li  class="menu-item">
+        <a href="/phd-prog">          Ph.D        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/prog?type=MD">          Post Graduate        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/prog?type=BD">          Graduate        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/prog?type=DD">          PG Diploma/Diploma        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/prog?type=CD">          Certificate        </a>
+          
+              </li>
+        </ul>
+        </li>
+                          
+            <li  class="menu-item menu-item--expanded">
+        <a href="/rc">          Study Centres<span class="icaret nav-plus fas fa-chevron-down"></span>        </a>
+          
+                      <ul class="menu sub-menu">
+                              
+            <li  class="menu-item">
+        <a href="/centre?rcid=1">          Dehradun Region        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/centre?rcid=2">          Roorkee Region        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/centre?rcid=3">          Pauri Region        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/centre?rcid=5">          Uttar Kashi        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/centre?rcid=4">          Haldwani Region        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/centre?rcid=9">          Karnaprayag        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/centre?rcid=7">          Pithoragarh        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/centre?rcid=6">          Ranikhet Region        </a>
+          
+              </li>
+        </ul>
+        </li>
+                          
+            <li  class="menu-item menu-item--expanded">
+        <a href="">          Notices<span class="icaret nav-plus fas fa-chevron-down"></span>        </a>
+          
+                      <ul class="menu sub-menu">
+                              
+            <li  class="menu-item">
+        <a href="/practical">          Practical        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/workshop">          Workshop        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/admissions">          Admissions        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/exam">          Exam        </a>
+          
+              </li>
+        </ul>
+        </li>
+                          
+            <li  class="menu-item ">
+        <a href="/student-corner">          Helpdesk        </a>
+          
+              </li>
+                          
+            <li  class="menu-item menu-item--expanded ">
+        <a href="">          Sections<span class="icaret nav-plus fas fa-chevron-down"></span>        </a>
+          
+                      <ul class="menu sub-menu">
+                              
+            <li  class="menu-item">
+        <a href="/alumni">          Alumni Association        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="https://uou.ac.in/central-library">          Central Library        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="https://uou.ac.in/admission">          Admission        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="https://uou.ac.in/exam-dept">          Exam        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/empc">          EMPC        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/mpdd">          MPDD        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/rsd">          Regional Services Directorate (RSD)        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/ciqa">          CIQA        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/estab">          Establishment        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/accounts">          Accounts        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="https://uou.ac.in/uouphd">          Directorate of Research and Innovation        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="https://uou.ac.in/diracd">          Directorate of Academic        </a>
+          
+              </li>
+                          
+            <li  class="menu-item">
+        <a href="/rti">          RTI        </a>
+          
+              </li>
+        </ul>
+        </li>
+                          
+            <li  class="menu-item">
+        <a href="/contact">          Contact        </a>
+          
+              </li>
+        </ul>
+  
+
+</div>
+
+
+        </div>  
+</nav>
+
+  </div>
+
+                  
+                    
+                                      <div class="after-offcanvas hidden">
+                        <div>
+    <div id="block-gavias-facdori-blank" class="block block-block-content block-block-contentc43634c9-d43b-45c5-953f-6c0c5bc983b4 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<nav aria-labelledby="block-gavias-facdori-account-menu-menu" id="block-gavias-facdori-account-menu" class="block block-menu navigation menu--account">
+          
+  
+  <h2  class="visually-hidden block-title block-title" id="block-gavias-facdori-account-menu-menu"><span>User account menu</span></h2>
+  
+  <div class="block-content">
+                 
+              <ul class="gva_menu">
+        
+            <li  class="menu-item">
+        <a href="/user/login" data-drupal-link-system-path="user/login">Log in</a>
+        
+      </li>
+        </ul>
+  
+
+
+        </div>  
+</nav>
+<div id="block-gavias-facdori-latestupdatestitle" class="block block-block-content block-block-content679c31c9-2a62-447a-9189-bd6b09b957df no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><i class="fa fa-bell fa-2x" aria-hidden="true"></i></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div class="views-element-container block block-views block-views-blockadmissions-block-2 no-title" id="block-views-block-admissions-block-2">
+  
+    
+      <div class="content block-content">
+      <div><div class="gva-view js-view-dom-id-a7502a78fe4e09d4b38d1b763d86e4ec0cfcfed40866b5c63d49fac32e2679fb">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="item-list">
+  
+  <ul>
+
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/02/5699" hreflang="en">सूचना :ऑनलाइन प्रवेश की अन्तिम तिथि 26 फ़रवरी 2026 तक विस्तारित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-02-20T12:00:00Z">20 Feb, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/02/5659" hreflang="en">सूचना: सत्र जुलाई 2025 में DPHCN एवं CFN के कार्यक्रम/पाठ्यक्रमों में पंजीकृत शिक्षार्थियों सम्बंधित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-02-01T12:00:00Z">1 Feb, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5658" hreflang="en">सूचना :ऑनलाइन प्रवेश की अन्तिम तिथि 20 फ़रवरी 2026 तक विस्तारित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-31T12:00:00Z">31 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5645" hreflang="en">सूचना : बी.एड. व एम.एड. विशेष शिक्षा में प्रवेश हेतु </a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-27T12:00:00Z">27 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/12/5533" hreflang="en">प्रवेश प्रारंभ सूचना: शैक्षणिक सत्र जनवरी 2026</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-12-31T12:00:00Z">31 Dec, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/12/5514" hreflang="en">सूचना: पुनः पंजीकरण बैक से संबंधित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-12-28T12:00:00Z">28 Dec, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/10/5248" hreflang="en">सूचना: बीएड. (विशेष शिक्षा) प्रवेश सम्बंधी अंतिम(Last) काउंसिलिंग हेतु अभ्यर्थियों के लिये आवश्यक निर्देश</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-10-12T12:00:00Z">12 Oct, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/10/5247" hreflang="en">सूचना :ऑनलाइन प्रवेश की अन्तिम तिथि 13 अक्टूबर 2025 तक विस्तारित </a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-10-10T12:00:00Z">10 Oct, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/10/5245" hreflang="en">सूचना: एमएड. (विशेष शिक्षा) एवं बीएड. (विशेष शिक्षा) प्रवेश सम्बंधी काउंसिलिंग हेतु अभ्यर्थियों के लिये आवश्यक निर्देश</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-10-09T12:00:00Z">9 Oct, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/10/5241" hreflang="en">सूचना: बीएड. (विशेष शिक्षा) प्रवेश सम्बंधी 4th काउंसिलिंग हेतु अभ्यर्थियों के लिये आवश्यक निर्देश </a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-10-08T12:00:00Z">8 Oct, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/10/5240" hreflang="en">सूचना: बीएड. (विशेष शिक्षा) प्रवेश सम्बंधी 3rd काउंसिलिंग हेतु अभ्यर्थियों के लिये आवश्यक निर्देश</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-10-07T12:00:00Z">7 Oct, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/10/5239" hreflang="en">सूचना: MBA, MCA, MTTM पाठ्यक्रम में प्रवेश लेने हेतु प्रवेश आवेदन की तिथि विस्‍तारित संबंधित </a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-10-06T12:00:00Z">6 Oct, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/10/5235" hreflang="en">सूचना: एमएड. (विशेष शिक्षा) प्रवेश सम्बंधी काउंसिलिंग हेतु अभ्यर्थियों के लिये आवश्यक निर्देश</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-10-06T12:00:00Z">6 Oct, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/10/5229" hreflang="en">Notice: MBA/MCA online verification</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-10-03T12:00:00Z">3 Oct, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/10/5228" hreflang="en">कार्यक्रम परिवर्तन संबंधी अधिसूचना</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-10-03T12:00:00Z">3 Oct, 2025</time>
+</span></span></li>
+    
+  </ul>
+
+</div>
+
+    
+
+  
+  <div class="more-link"><a href="/admissions">more</a></div>
+
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+<div id="block-admcontact" class="block block-block-content block-block-content624ff318-b748-4de0-9d03-a4d6df29be8a no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxnpage"><h4 class="text-align-center"><strong>Incharge&nbsp; (Admission)</strong></h4><p class="text-align-center"><img class="imgborderb" src="https://uou.ac.in/sites/default/files/styles/thumbnail/public/people/2017/sprasad.jpg" width="83" height="100"></p><p class="text-align-center"><strong>Dr. Sumit Prasad</strong></p><p class="text-align-center"><strong>Email :</strong> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d8b9bcb5b1ababb1b7b698adb7adf6b9bbf6b1b6">[email&#160;protected]</a></p><p class="text-align-center"><strong>Phone: </strong>05946-286043, 286002</p><p class="text-align-center"><strong>Admission Staff</strong><br>Dr. Vinod Kumar (Assistant Incharge )&nbsp;<br>Dr. Vishal Kumar Sharma (Assistant Incharge)<br>Dr. Deep Prakash (Assistant Incharge)<br>Mr. Deepak Kumar (Assistant Registrar )<br>Mr. Pawan Kumar (DEB ID Nodal Officer, Assistant Director IT)<br>Mrs. Sarojani (Research Officer Admission)<br>Rekha Bisht (Clerk) <br/>Mrs. Poonam Panoo (Clerk)<br/>Mr. Pankaj Bisht (Clerk)&nbsp;<br>Mr. Umesh Singh Khanwal (Clerk)<br>Ms. Sangeeta Raiypa (Clerk)<br>&nbsp;</p></div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-admimplinks" class="block block-block-content block-block-content0f300685-961e-4646-87f7-702183484cb3 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><p><strong>Important Links</strong></p>
+
+<p><i class="fas fa-arrow-right"></i><a href="https://online.uou.ac.in/"> Online Admission</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://www.uou.ac.in/admission-faqs"> Admission: FAQ's</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://www.uou.ac.in/old-prospectus"> Old Prospectus</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://prezi.com/view/4X5hA4dBAWkknNblpfOD/"> Presentation Admission Section</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://uou.ac.in/downloads/Admission-Manual-21.pdf"> Admission Manual 2021</a></p>
+
+<p><i class="fas fa-arrow-right"></i><a href="https://online.uou.ac.in/OnlineApplicationStatus.aspx"> Check Application Status/Reprint Form</a></p>
+
+<p><i class="fas fa-arrow-right"></i> <a href="https://online.uou.ac.in/SA_DataChange.aspx">Student Information Change&nbsp;</a></p>
+
+<p><i class="fas fa-arrow-right"></i><a href="https://online.uou.ac.in/OnlineICardPrint.aspx"> ID-Card Print</a></p>
+
+<p><i class="fas fa-arrow-right"></i> <a href="https://uou.ac.in/academic-calendar">Academic Calendar</a></p>
+
+<p><i class="fas fa-arrow-right"></i><a href="/sites/default/files/form/Fee-Reimbursement.pdf"> Admission Fee Refund Form</a></p>
+
+<p><i class="fas fa-arrow-right"></i> Re-Admission Form for all Programmes</p>
+
+<p><i class="fas fa-arrow-right"></i><a href="https://uou.ac.in/mom-admission">  MoM of Admission Committee</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://uou.ac.in/downloads/admission/Credit-Transfer-Report-IGNOU-SWAYAM-Courses.pdf"> Credit Transfer Report of IGNOU SWAYAM Courses</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://uou.ac.in/downloads/admission/School-board-list.pdf">Updated List of Intermediate Equivalence issued by उपर सचिव उत्तराखण्ड विद्यालयी शिक्षा on 25th Sep 2023</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://uou.ac.in/downloads/admission/fee-structure">Fees Structure for Graduation Programmes: Batch July 2024 onwards</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://uou.ac.in/announcement/2024/07/4233"> Graduation Level Fees Structure for July 2023 Batch</a></p>
+<p>&nbsp;</p>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-alumniblock" class="block block-block-content block-block-content892451d4-9cd0-4d9b-aa2d-496323b3c942 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><i class="fas fa-users fa-3x"></i></div>
+            <div class="content-inner"><a href="https://uou.ac.in/alumni">
+				<div class="title"><h4>Alumni Portal</h4></div>
+				<div class="desc">click here</div></a>
+			</div>
+		</div>
+    </div>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div class="views-element-container block block-views block-views-blockadmissions-block-1" id="block-views-block-admissions-block-1">
+  
+      <h2 class="block-title" ><span>Announcements</span></h2>
+    
+      <div class="content block-content">
+      <div><div class="gva-view js-view-dom-id-412dd3f95424523c48ec9bd17b1a6927950a50f8068c7330b6a5a7b7f4f3bdc9">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="item-list">
+  
+  <ul>
+
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/02/5699" hreflang="en">सूचना :ऑनलाइन प्रवेश की अन्तिम तिथि 26 फ़रवरी 2026 तक विस्तारित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-02-20T12:00:00Z">20 Feb, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/02/5659" hreflang="en">सूचना: सत्र जुलाई 2025 में DPHCN एवं CFN के कार्यक्रम/पाठ्यक्रमों में पंजीकृत शिक्षार्थियों सम्बंधित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-02-01T12:00:00Z">1 Feb, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5658" hreflang="en">सूचना :ऑनलाइन प्रवेश की अन्तिम तिथि 20 फ़रवरी 2026 तक विस्तारित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-31T12:00:00Z">31 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5645" hreflang="en">सूचना : बी.एड. व एम.एड. विशेष शिक्षा में प्रवेश हेतु </a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-27T12:00:00Z">27 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/12/5533" hreflang="en">प्रवेश प्रारंभ सूचना: शैक्षणिक सत्र जनवरी 2026</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-12-31T12:00:00Z">31 Dec, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/12/5514" hreflang="en">सूचना: पुनः पंजीकरण बैक से संबंधित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-12-28T12:00:00Z">28 Dec, 2025</time>
+</span></span></li>
+    
+  </ul>
+
+</div>
+
+    
+
+  
+  <div class="more-link"><a href="/admissions">more</a></div>
+
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+<div id="block-assignmentsblock" class="block block-block-content block-block-contentedf04cd5-7cde-4014-b486-e4c161373fdb no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><i class="fas fa-file-alt fa-3x"></i></div>
+            <div class="content-inner"><a href="/assignment ">
+				<div class="title"><h4>Assignments</h4></div>
+				<div class="desc">click here</div></a>
+			</div>
+		</div>
+    </div>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-ebooksblock" class="block block-block-content block-block-content3bbdb2f2-9a7b-4c00-b922-f7772f6236ea no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><i class="fas fa-file-pdf fa-3x"></i></div>
+            <div class="content-inner"><a href="/programmes ">
+				<div class="title"><h4>E-Books/Syllabus</h4></div>
+				<div class="desc">Download SLM</div></a>
+			</div>
+		</div>
+    </div>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div class="views-element-container block block-views block-views-blockexam-block-2 no-title" id="block-views-block-exam-block-2">
+  
+    
+      <div class="content block-content">
+      <div><div class="gva-view js-view-dom-id-4121b03a81c79b3784e37162df1c65aef195d0db7e3f3ce5ca2bbbde28aa488d">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="item-list">
+  
+  <ul>
+
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5657" hreflang="en">सूचना: एम0बी0ए0/एम0सी0ए0/ए0टी0टी0एम0/एम0ए0 योग/बी0ए0 योग (ऑनर्स) प्रवेश परीक्षा की तिथि विस्तार के संबंध में।</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5656" hreflang="en">सूचना: शीतकालीन परीक्षा सत्र दिसम्बर-2025 की परीक्षाओं का स्‍थायी परीक्षा कार्यक्रम (Final Exam Date Sheet )</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5649" hreflang="en">सूचना: विश्वविद्यालय की ग्रीष्मकालीन परीक्षा सत्र जून- 2025 से संबंधित परीक्षाओं में अनुचित साधन प्रयोग (UFM) में सम्मिलित हुए शिक्षर्थियों के संबंध में।</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5644" hreflang="en">Notice : Tentative Exam Datesheet February-2026</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5625" hreflang="en">सूचना: सत्र जून-2025 की परीक्षाओं हेतु स्क्रूटनी का परीक्षाफल</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5590" hreflang="en">सूचना: एम0ए0 योग/बी0ए0 योग ऑनर्स कार्यक्रम में प्रवेश परीक्षा आवेदन किये जाने के संबध मे।</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5546" hreflang="en">सूचना : परीक्षार्थियों को अन्य परीक्षा केन्द्र में स्थानांतरण के संबंध में</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/12/5447" hreflang="en">सूचना : Re Registration Back भरने की अंतिम तिथि दिनांक 26.12.2025 तक विस्तारित करने के संबंध में।</a></span></span></li>
+    
+  </ul>
+
+</div>
+
+    
+
+  
+  <div class="more-link"><a href="/exam">more</a></div>
+
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+<div class="views-element-container block block-views block-views-blockexam-block-3" id="block-views-block-exam-block-3">
+  
+      <h2 class="block-title" ><span>Exam Schedule</span></h2>
+    
+      <div class="content block-content">
+      <div><div class="gva-view js-view-dom-id-ab0c8b6520daed46862635bc0934dd4a60bd5524109285b73254f6685e95cafa">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="item-list">
+  
+  <ul>
+
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5656" hreflang="en">सूचना: शीतकालीन परीक्षा सत्र दिसम्बर-2025 की परीक्षाओं का स्‍थायी परीक्षा कार्यक्रम (Final Exam Date Sheet )</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5644" hreflang="en">Notice : Tentative Exam Datesheet February-2026</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/08/5010" hreflang="en">दिनांक 27 अगस्‍त 2025 से प्रारम्‍भ होने वाली पीएच0डी0 कोर्स वर्क की परीक्षाओं का परीक्षा कार्यक्रम (Date sheet)</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/08/4997" hreflang="en">दिनांक 06 अगस्त 2025 की प्रथम पाली (09:00AM-11:00 AM) की परीक्षा में जो परीक्षार्थी भारी वर्षा के दृृृृृष्टिगत उपस्थित नही हो पाये थे , उन परीक्षार्थियों की नवीनतम परीक्षा तिथि के संबंध में सूचना</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/07/4926" hreflang="en">सूचना: ग्रीष्मकालीन परीक्षा सत्र जून-2025 की परीक्षाओं का स्‍थायी परीक्षा कार्यक्रम (Final Date Sheet ) </a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/06/4911" hreflang="en">Notice: Revised Tentative Exam Datesheet June 2025</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/06/4897" hreflang="en">Exam Schedule: ग्रीष्मकालीन परीक्षा सत्र जून-2025 (जिनकी परीक्षाएं दिनांक 11/07/2025 से प्रारम्भ की जा रही है) का अस्थायी परीक्षा कार्यक्रम</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/03/4725" hreflang="en">सूचना: प्रश्न पत्र संख्या VAC-15 की परीक्षा तिथि समय के संबंधित</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/02/4677" hreflang="en">प्रश्‍नपत्र कोड BSCBO-201 की परीक्षा तिथि एवं पाठ्यक्रम MAPSY-24 में पंजीकृत विद्यार्थियों/परीक्षार्थियों के प्रश्न पत्र कोड MAPSY-502 को परिवर्तित कर MAPSY-511 किये जाने संबंधित अतिआवश्यक सूचना</a></span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/01/4644" hreflang="en">Notice: शीतकालीन परीक्षा सत्र दिसम्‍बर-2024 का स्थायी परीक्षा कार्यक्रम (Revised Final Date Sheet )</a></span></span></li>
+    
+  </ul>
+
+</div>
+
+    
+
+  
+  <div class="more-link"><a href="/">more</a></div>
+
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+<div id="block-examcontact" class="block block-block-content block-block-content32c445f6-3942-4cf7-9255-9a3060df8393 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item">
+<h4 class="text-align-center"><strong>Controller of Examination</strong></h4>
+
+<p class="text-align-center"><img alt="coe" data-entity-type="file" data-entity-uuid="0ec43bb9-2cac-4000-99e8-1b7d89703fe8" src="/sites/default/files/inline-images/coe.jpg" class="align-center" width="111" height="145" loading="lazy"></p>
+
+<p class="text-align-center"><strong>Prof. Somesh Kumar</strong></p>
+
+<p class="text-align-center"><strong>Email :</strong>  <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="6c09140d0105020d180503022c190319420d0f420502">[email&#160;protected]</a> </p>
+
+<p class="text-align-center"><strong>Phone: </strong>05946-286022,286023</p>
+
+<p class="text-align-center"><a href="https://uou.ac.in/exam-staff"><strong>Exam Department Staff Details</strong></a><br>
+&nbsp;</p>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-examimportantlinks" class="block block-block-content block-block-contentc0355287-c402-47df-a05c-2a3c15204836 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><p><strong>Important Links</strong></p>
+
+<p><i class="fas fa-arrow-right"></i> <a href="https://online.uou.ac.in/UoUStudentExamApplicationTermCondition.aspx">Apply for Back Exam</a></p>
+
+<p><i class="fas fa-arrow-right"></i><a href="https://online.uou.ac.in/econvocation/UoUECONFormAll.aspx"> Apply for Degree Online </a></p>
+
+<p><i class="fas fa-arrow-right"></i><a href="https://online.uou.ac.in/SE_NOC.aspx"> Apply for Provisional Degree/NOC</a></p>
+
+<p><i class="fas fa-arrow-right"></i><a href="https://online.uou.ac.in/Student_NOC_PDC_Download.aspx"> Download Provisional Degree/NOC</a></p>
+
+<p><i class="fas fa-arrow-right"></i><a href="http://results.uou.ac.in/TransScriptResults.aspx"> Download Transcript/MarkSheet</a></p>
+
+<p><i class="fas fa-arrow-right"></i> <a href="http://results.uou.ac.in/CurrentResults.aspx">Download Online Marksheet</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://uou.ac.in/online-assignment">Online Assignment</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://online.uou.ac.in/SE_CityChange.aspx">Exam City Change form</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://online.uou.ac.in/UoUStudentExamFormI.aspx">Improvement Exam Form</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="http://admdesk.uou.ac.in/onlineadmitcard.aspx
+">Download Exam Admit Card</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="https://www.digilocker.gov.in/dashboard/documents">Download Maksheet using Digilocker</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="/sites/default/files/form/bobchallan.pdf"> Fee Challan for Exam&nbsp;</a></p>
+<p><i class="fas fa-arrow-right"></i><a href="/convocation">Convocation</a></p>
+<button class="buttonn11 buttonn2"><a href="http://results.uou.ac.in/">Download Result for Main/Back/Improvement</a></button>
+<p>&nbsp;</p>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-lecturenotesblock" class="block block-block-content block-block-content0b84f217-9994-4042-a489-16c565711aaf no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><i class="fas fa-file fa-3x"></i></div>
+            <div class="content-inner"><a href="/lecture-notes">
+				<div class="title"><h4>Lecture Notes</h4></div>
+				<div class="desc">click here</div></a>
+			</div>
+		</div>
+    </div>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-librarycontact" class="block block-block-content block-block-contentb12e8faa-6e91-4be5-a319-37321b2147c4 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxnpage"><h3>Library Staff</h3><p style="text-align:left;"><strong>Nodal officer Central Library:&nbsp; &nbsp;&nbsp;&nbsp;</strong> &nbsp;<br>Professor Arvind Bhatt&nbsp;</p><p style="text-align:left;"><strong>Assistant Registrar Central Library:&nbsp;</strong>&nbsp;<br>Mr. Deepak Kumar</p><p style="text-align:left;"><strong>Cataloguer: &nbsp;&nbsp;&nbsp;</strong> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>Dr. Meetu Bhatt</p><p style="text-align:left;"><strong>Library Clerk: &nbsp;</strong> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>Ms. Ashwini Kutiyal</p><p style="text-align:left;">Mrs Nirmala</p><p style="text-align:left;"><strong>Library Attendant: &nbsp;</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<br>Mr. Naveen Joshi</p></div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-oldquestionblock" class="block block-block-content block-block-content6a735383-8c32-4cf9-bae2-6373e57464df no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><i class="fas fa-file-pdf fa-3x"></i></div>
+            <div class="content-inner"><a href="/old-question-papers">
+				<div class="title"><h4>Old Question Papers</h4></div>
+				<div class="desc">Download here</div></a>
+			</div>
+		</div>
+    </div>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-onlinesupportblock" class="block block-block-content block-block-content485098da-0b73-4149-866a-d3d435731d59 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><i class="fas fa-clipboard-check fa-3x"></i></div>
+            <div class="content-inner"><a href="http://support.uou.ac.in/open.php">
+				<div class="title"><h4>Register Complaint / Queries</h4></div>
+				<div class="desc"></div></a>
+			</div>
+		</div>
+    </div>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-programmeoffered" class="block block-block-content block-block-content77ae7aa5-f142-4ebe-90bb-fcdf1536c769 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><p><strong>Programme Offered</strong></p>
+
+<p><i class="fas fa-link"></i> <a href="https://uou.ac.in/prog?type=MD" title="Post-Graduate-Programmes-aug20.pdf" type="application/pdf; length=1699160">Post Graduate Programme</a></p>
+
+<p><i class="fas fa-link"></i> <a href="https://uou.ac.in/prog?type=BD" title="Graduate-Programmes-5f.pdf" type="application/pdf; length=1262583">Graduate Programme</a></p>
+
+<p><i class="fas fa-link"></i> <a href="https://uou.ac.in/prog?type=DD" title="Post-Graduate-Diploma-Programmes20.pdf" type="application/pdf; length=637268">Post Graduate Diploma Programme</a></p>
+
+<p><i class="fas fa-link"></i><a href="https://uou.ac.in/prog?type=DD" title="Diploma-Programmes-20.pdf" type="application/pdf; length=740158">Diploma Programme</a></p>
+
+<p><i class="fas fa-link"></i> <a href="https://uou.ac.in/prog?type=CD" title="Certificate_Programmes_6.pdf" type="application/pdf; length=757954">Certificate Programme</a></p>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-studentoneviewblock" class="block block-block-content block-block-content8271ad46-04d6-4c41-9261-690ae6addfb4 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><i class="fas fa-address-card fa-3x"></i></div>
+            <div class="content-inner"><a href="https://oneview.uou.ac.in/ ">
+				<div class="title"><h4>One View</h4></div>
+				<div class="desc">Check your status</div></a>
+			</div>
+		</div>
+    </div>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div id="block-videogalleryblock" class="block block-block-content block-block-content6bda1299-75d2-456a-809c-1c2b7e21af47 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><i class="fas fa-video fa-3x"></i></div>
+            <div class="content-inner"><a href="/video">
+				<div class="title"><h4>Video Gallery</h4></div>
+				<div class="desc">click here</div></a>
+			</div>
+		</div>
+    </div>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div class="views-element-container block block-views block-views-blockpress-block-2 no-title" id="block-views-block-press-block-2">
+  
+    
+      <div class="content block-content">
+      <div><div class="gva-view js-view-dom-id-f2725598e97c5e8c7a216b06da3763c542574081a2e8643dc3642d3eb0485d10">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="views-press">
+  
+  <ul>
+
+          <li class="view-list-item" ><div class="views-field views-field-field-press-date"><div class="field-content"><a href="/press/2026/01/5613" hreflang="en"> यूओयू का १०वां दीक्षांत समारोह संपन्न हुआ</a> | Hindustan : <time datetime="2026-01-13T12:00:00Z">2026-01-13</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-field-press-date"><div class="field-content"><a href="/press/2026/01/5599" hreflang="en">यूओयू में 12 जनवरी को होने वाले दीक्षांत समारोह मे राज्यपाल जी होंगे मुख्य अतिथि</a> | Hindustan : <time datetime="2026-01-09T12:00:00Z">2026-01-09</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-field-press-date"><div class="field-content"><a href="/press/2026/01/5598" hreflang="en">यूओयू में पुराने सरकारी वाहन को मिला लोक संस्कृति का नया रंग</a> | Dainik Jagran : <time datetime="2026-01-09T12:00:00Z">2026-01-09</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-field-press-date"><div class="field-content"><a href="/press/2025/12/5473" hreflang="en">यूओयू में दो दिवसीय कृषि एवं संबद्ध विज्ञान में नवाचार एवं वर्तमान प्रगति विषय पर अंतरराष्‍ट्रीय सम्‍मेलन ।</a> | Hindustan : <time datetime="2025-12-16T12:00:00Z">2025-12-16</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-field-press-date"><div class="field-content"><a href="/press/2025/12/5424" hreflang="en">यूओयू का दसवां दीक्षांत समारोह 12 जनवरी को</a> | Hindustan : <time datetime="2025-12-05T12:00:00Z">2025-12-05</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-field-press-date"><div class="field-content"><a href="/press/2025/12/5416" hreflang="en">यूओयू के मेसिप ओपन ऑनलाइन कोर्स ने छोड़ी छाप</a> | Amar Ujala : <time datetime="2025-12-03T12:00:00Z">2025-12-03</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-field-press-date"><div class="field-content"><a href="/press/2025/11/5405" hreflang="en">मुबंई आईआईटी से भी जुड़ेगा मुक्‍त विवि</a> | Amar Ujala : <time datetime="2025-11-29T12:00:00Z">2025-11-29</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-field-press-date"><div class="field-content"><a href="/press/2025/11/5390" hreflang="en">आईआईटी रूड़की और यूओयू के बीच पाठ़यक्रम समझौता</a> | Dainik Jagran : <time datetime="2025-11-27T12:00:00Z">2025-11-27</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-field-press-date"><div class="field-content"><a href="/press/2025/11/5297" hreflang="en">उत्तराखण्ड मुक्त विश्वविद्यालय ने मनाया 20वां स्थापना दिवस </a> | Amar Ujala : <time datetime="2025-11-01T12:00:00Z">2025-11-01</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-field-press-date"><div class="field-content"><a href="/press/2025/11/5298" hreflang="en">उत्तराखण्ड मुक्त विश्वविद्यालय ने मनाया 20वां स्थापना दिवस </a> | Amar Ujala : <time datetime="2025-11-01T12:00:00Z">2025-11-01</time>
+</div></div></li>
+    
+  </ul>
+
+</div>
+
+    
+
+  
+  <div class="more-link"><a href="/press">more</a></div>
+
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+<div id="block-lecturebroadcast" class="block block-block-content block-block-content07df1ed2-e4e7-4dcd-b03f-eb41c4fca388 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><i class="fas fa-clipboard-check fa-3x"></i></div>
+            <div class="content-inner"><a href="https://www.swayamprabha.gov.in/index.php/program/current/20">
+				<div class="title"><h4>Lecture Broadcast Schedule</h4></div>
+				<div class="desc"></div></a>
+			</div>
+		</div>
+    </div>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+                    </div>
+                                 </div>
+                  
+                <div id="menu-bar" class="menu-bar menu-bar-mobile d-lg-none d-xl-none">
+                  <span class="one"></span>
+                  <span class="two"></span>
+                  <span class="three"></span>
+                </div>
+    
+                                  <div class="gva-search-region search-region">
+                    <span class="icon"><i class="gv-icon-52"></i></span>
+                    <div class="search-content">  
+                        <div>
+    <div class="search-block-form block block-search container-inline" data-drupal-selector="search-block-form" id="block-gavias-facdori-searchform" role="search">
+  
+    
+      <form action="/search/node" method="get" id="search-block-form" accept-charset="UTF-8" class="search-form search-block-form">
+  <div class="js-form-item form-item js-form-type-search form-item-keys js-form-item-keys form-no-label">
+      <label for="edit-keys" class="visually-hidden">Search</label>
+        <input title="Enter the terms you wish to search for." data-drupal-selector="edit-keys" type="search" id="edit-keys" name="keys" value="" size="15" maxlength="128" class="form-search" />
+
+        </div>
+<div data-drupal-selector="edit-actions" class="form-actions js-form-wrapper form-wrapper" id="edit-actions"><input class="search-form__submit button js-form-submit form-submit" data-drupal-selector="edit-submit" type="submit" id="edit-submit" value="Search" />
+</div>
+
+</form>
+
+  </div>
+
+  </div>
+
+                    </div>  
+                  </div>
+                                
+                                  <div class="quick-side-icon d-none d-lg-block d-xl-block">
+                    <div class="icon"><a href="#"><span class="qicon gv-icon-103"></span></a></div>
+                  </div>
+                  
+
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+
+
+		
+		
+		<div role="main" class="main main-page">
+		
+			<div class="clearfix"></div>
+				
+
+							<div class="help gav-help-region">
+					<div class="container">
+						<div class="content-inner">
+							
+						</div>
+					</div>
+				</div>
+						
+			<div class="clearfix"></div>
+							<div class="before_content area">
+					<div class="container">
+						<div class="row">
+							<div class="col-xs-12">
+								  <div>
+    <div id="block-gavias-facdori-page-title" class="block block-core block-page-title-block no-title">
+  
+    
+      <div class="content block-content">
+      
+  <h1 class="page-title">
+<span property="schema:name">UOU</span>
+</h1>
+
+
+    </div>
+  </div>
+
+  </div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+						
+			<div class="clearfix"></div>
+			
+			<div id="content" class="content content-full">
+				<div class="container-full container-bg">
+					<div class="content-main-inner">
+	<div id="page-main-content" class="main-content">
+		<div class="main-content-inner">
+			
+							<div class="content-main">
+					  <div>
+    <div id="block-gavias-facdori-content" class="block block-system block-system-main-block no-title">
+  
+    
+      <div class="content block-content">
+      <!-- Start Display article for detail page -->
+
+<div data-history-node-id="1554" typeof="schema:WebPage" class="node node--type-page node--view-mode-full">
+  <div class="header-title">
+  
+    <div class="container">
+      <h2 class="title"><span>
+<span property="schema:name">UOU</span>
+</span></h2>
+    </div>
+  </div>
+  
+  <div class="node__content clearfix">
+      <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-field-content-builder field--type-gavias-content-builder field--label-hidden field__item"><div class="gavias-blockbuilder-content">
+   
+  <div class="gavias-builder--content">		  	<div class="gbb-row-wrapper section row-first-level  gbb-row  bg-size-cover"  style=""  data-onepage-title="Slider">
+		  			    	<div class="bb-inner remove_padding">  
+		      	<div class="bb-container container-fw">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-8 col-lg-8 col-md-8 col-sm-12 col-xs-12  " style="margin-right:-15px">
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class=" clearfix widget gsc-block-drupal title-align-left  hidden-title-on remove-margin-on text-dark" ><div id="block-gaviassliderlayerhome" class="block block-gavias-sliderlayer block-gavias-sliderlayer-blockgavias-sliderlayer-block____1 no-title">
+  
+    
+      <div class="content block-content">
+      <div class="gavias_sliderlayer rev_slider_wrapper fullwidthbanner-container" style="height:400px"  data-source="gallery">
+   <div id="slider-ovdjf" class="rev_slider fullwidthabanner" data-version="5.4.8.1">
+      <ul>
+         <li data-transition="random" data-easein="Power0.easeIn" data-easeout="Power1.easeOut" data-slotamount="default" data-kenburns="off" data-masterspeed="800" data-index="rs-1" data-saveperformance="off" >
+   	<img class="rev-slidebg" src="/sites/default/files/uou-ban-8.jpg" alt=""  data-bgcolor="#f2f2f2" data-duration="1000" data-bgparallax="8"  data-scalestart="0" data-scaleend="0" data-kenburns="off"  data-bgrepeat="no-repeat" style="background-color:#f2f2f2" data-bgfit="cover" data-bgposition="center top" /></li>
+
+<li data-transition="random" data-easein="Power0.easeIn" data-easeout="Power1.easeOut" data-slotamount="default" data-kenburns="off" data-masterspeed="800" data-index="rs-2" data-saveperformance="off" >
+   	<img class="rev-slidebg" src="/sites/default/files/617699410_1293547799465822_2778027999491122165_n.jpg" alt=""  data-bgcolor="#f2f2f2" data-duration="1000" data-bgparallax="8"  data-scalestart="0" data-scaleend="0" data-kenburns="off"  data-bgrepeat="no-repeat" style="background-color:#f2f2f2" data-bgfit="cover" data-bgposition="center top" /></li>
+
+<li data-transition="random" data-easein="Power0.easeIn" data-easeout="Power1.easeOut" data-slotamount="default" data-kenburns="off" data-masterspeed="800" data-index="rs-3" data-saveperformance="off" >
+   	<img class="rev-slidebg" src="/sites/default/files/10convo_0.jpg" alt=""  data-bgcolor="#f2f2f2" data-duration="1000" data-bgparallax="8"  data-scalestart="0" data-scaleend="0" data-kenburns="off"  data-bgrepeat="no-repeat" style="background-color:#f2f2f2" data-bgfit="cover" data-bgposition="center top" /></li>
+
+<li data-transition="random" data-easein="Power0.easeIn" data-easeout="Power1.easeOut" data-slotamount="default" data-kenburns="off" data-masterspeed="800" data-index="rs-4" data-saveperformance="off" >
+   	<img class="rev-slidebg" src="/sites/default/files/sl22.jpg" alt=""  data-bgcolor="#f2f2f2" data-duration="1000" data-bgparallax="8"  data-scalestart="0" data-scaleend="0" data-kenburns="off"  data-bgrepeat="no-repeat" style="background-color:#f2f2f2" data-bgfit="cover" data-bgposition="center top" /></li>
+
+<li data-transition="random" data-easein="Power0.easeIn" data-easeout="Power1.easeOut" data-slotamount="default" data-kenburns="off" data-masterspeed="800" data-index="rs-5" data-saveperformance="off" >
+   	<img class="rev-slidebg" src="/sites/default/files/uou-home-bann-10.jpg" alt=""  data-bgcolor="#f2f2f2" data-duration="1000" data-bgparallax="8"  data-scalestart="0" data-scaleend="0" data-kenburns="off"  data-bgrepeat="no-repeat" style="background-color:#f2f2f2" data-bgfit="cover" data-bgposition="center top" /></li>
+
+         
+      </ul>
+      <div class="tp-bannertimer tp-top"></div>
+   </div>
+</div>
+
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">
+
+jQuery(document).ready(function($){
+    jQuery("#slider-ovdjf").show().revolution({
+      sliderType:"standard",
+      sliderLayout:"auto",
+      dottedOverlay:"none",
+      delay: 9000,
+      minHeight: 0,
+      fullScreenAutoWidth: "auto",
+      fullScreenAlignForce: "off",
+      fullScreenOffset: "0",
+      visibilityLevels:[1240,1024,778,480],
+            gridwidth:1000,
+      gridheight:400,
+      lazyType:"none",
+      shadow:0,
+      spinner:"spinner0",
+      stopLoop:"off",
+      stopAfterLoops:-1,
+      stopAtSlide:-1,
+      shuffle:"off",
+      autoHeight:"off",
+      disableProgressBar:"off",
+      hideThumbsOnMobile:"off",
+      hideSliderAtLimit:0,
+      hideCaptionAtLimit:0,
+      hideAllCaptionAtLimit: 0,
+      debugMode:false,
+      parallax:{
+        type: 'mouse',
+        origo: 'slidercenter',
+        speed: 2000,
+        levels: [4,5,6,7,12,16,10,50,46,47,48,49,50,55],
+      },
+      navigation: {
+        keyboardNavigation:"off",
+        keyboard_direction: "horizontal",
+        mouseScrollNavigation:"off",
+        mouseScrollReverse:"default",
+        onHoverStop:"on",
+        touch:{
+          touchenabled:"on",
+          touchOnDesktop:"on",
+          swipe_threshold: 75,
+          swipe_min_touches: 50,
+          swipe_direction: "horizontal",
+          drag_block_vertical: false
+        },
+        arrows: {
+          style:"gyges",
+          enable: true,
+          hide_delay:200,
+          hide_delay_mobile: 1200,
+          tmp:'',
+          left: {
+            h_align:"left",
+            v_align:"center",
+            h_offset:20,
+            v_offset:0          },
+          right: {
+            h_align:"right",
+            v_align:"center",
+            h_offset:20,
+            v_offset:0          }
+        },
+        bullets: {
+          enable:false,
+          hide_onmobile:false,
+          hide_onleave:false,
+          direction:"horizontal",
+          h_align:"center",
+          v_align:"bottom",
+          h_offset:0,
+          v_offset:20,
+          space: 10
+        }
+      },
+      fallbacks: {
+        simplifyAll: "off",
+        nextSlideOnWindowFocus: "off",
+        disableFocusListener: true,
+      }
+    });
+});
+
+</script>
+
+
+    </div>
+  </div>
+</div>	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-4 col-lg-4 col-md-4 col-sm-12 col-xs-12  " style="padding-right:15px; margin-right:0px; margin-left:-8px">
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	                    <div class="widget gsc-heading whatsnew align-center style-1 text-light " >
+            <div class="heading-top">
+                              <h2 class="title fsize-20 fw-00"><span>What's New</span></h2>            </div>
+            <div class="heading-line no-heading-line"></div>                     </div>
+         <div class="clearfix"></div>
+         <div class=" clearfix widget gsc-block-drupal title-align-left whatsnewblock hidden-title-off remove-margin-on text-dark" ><div id="block-whatsnew" class="block block-block-content block-block-content2243c312-0a54-46d2-ad11-116c808f85a4 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><style>
+
+        	.blink{
+		width: 100%;
+padding: 5px;
+text-align: center;
+font-size: 18px;
+color: white;
+animation: blink 1s linear infinite;
+font-weight: bold;
+	}
+.blink a{
+			color:white}
+@keyframes blink{
+0%{opacity: 0;}
+50%{opacity: .7;}
+100%{opacity: 1;}
+}
+    </style>
+
+<ul class="news-item1">
+
+<li><div style="background-color: #f70000;"><div class="blink"><a href="https://uou.ac.in/online-assignment"><span>Online Assignment</a></div></div></li>
+<li><img alt="" src="https://uou.ac.in/sites/default/files/inline-images/new.gif" /><a href="https://uou.ac.in/form/online-ph-d-application-form">Apply for Ph.D. Programme-2026 </a> </li>
+<li><img alt="" src="https://uou.ac.in/sites/default/files/inline-images/new.gif" /><a href="https://online.uou.ac.in/ncvet/NCVETForm.aspx">Apply for Assistant Homestay Manager-(Guidance/Counselling Form)</a> </li>
+<li><img alt="" src="https://uou.ac.in/sites/default/files/inline-images/new.gif" /><a href="https://www.uou.ac.in/sites/default/files/2025-04/UGC_DEB_July_2025_Application.pdf">UGC DEB Application July 2025</a> </li>
+<li><img alt="" src="https://uou.ac.in/sites/default/files/inline-images/new.gif" /><a href="https://www.uou.ac.in/sites/default/files/2025-03/uou20250301.pdf">NIRF Data 2025</a> </li>
+
+
+<li><a href="https://online.uou.ac.in/econvocation/UoUECONFormAll.aspx"><img alt="" src="https://uou.ac.in/sites/default/files/inline-images/new.gif" />Apply for Degree Online</strong></a> | <a href="https://online.uou.ac.in/SE_NOC.aspx">Apply for Provisional Degree/NOC</a></li>
+<li><a href="https://online.uou.ac.in/Student_NOC_PDC_Download.aspx"><img alt="" src="https://uou.ac.in/sites/default/files/inline-images/new.gif" />Download Provisional Degree/NOC</a> | <a href="http://results.uou.ac.in/TransScriptResults.aspx">Download Transcript/MarkSheet </a></li>
+
+</ul>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+</div>	         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				</div>  
+				  	<div class="gbb-row-wrapper section row-first-level  gbb-row  bg-size-width-100"  style="background-color:#f3f3f3"  data-onepage-title="Notice">
+		  			    	<div class="bb-inner remove_padding">  
+		      	<div class="bb-container container-fw">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-1 col-lg-1 col-md-1 col-sm-2 col-xs-6  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class="column-content  " ><div style="background: #ffaa01; padding: 10px; color: #000; font-size: 18px;">Notices</div></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-11 col-lg-11 col-md-12 col-sm-12 col-xs-12  " style="padding-top:5px; padding-bottom:5px">
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class=" clearfix widget gsc-block-drupal title-align-left  hidden-title-off remove-margin-on text-dark" ><div class="views-element-container block block-views block-views-blocknews-ticker-block-1 no-title" id="block-gavias-facdori-views-block-news-ticker-block-1-2">
+  
+    
+      <div class="content block-content">
+      <div><div class="gva-view js-view-dom-id-d41065be63813b962446d2d0566f712df3aea8817269bea9f281783e89a582eb">
+  
+  
+  
+
+  
+  
+  
+
+    <div class="skin-default">
+    
+    <div id="views_slideshow_cycle_main_news_ticker-block_1" class="views_slideshow_cycle_main views_slideshow_main">
+    <div id="views_slideshow_cycle_teaser_section_news_ticker-block_1"  class="views_slideshow_cycle_teaser_section">
+     <div id="views_slideshow_cycle_div_news_ticker-block_1_0"  class="views_slideshow_cycle_slide views_slideshow_slide views-row-1 views-row-odd">
+      <div  class="views-row views-row-0 views-row-odd views-row-first">
+  <span><span class="lupdates"><a href="/announcement/2026/02/5699" hreflang="en">सूचना :ऑनलाइन प्रवेश की अन्तिम तिथि 26 फ़रवरी 2026 तक विस्तारित</a></span></span>
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_news_ticker-block_1_1"  class="views_slideshow_cycle_slide views_slideshow_slide views-row-2 views_slideshow_cycle_hidden views-row-even">
+      <div  class="views-row views-row-1 views-row-even">
+  <span><span class="lupdates"><a href="/announcement/2026/02/5698" hreflang="en"> सूचना: बी.एड. (ODL) चतुर्थ सेमेस्टर EPC-2, EPC-3 एवं EPC-4, तथा CPS-19 (मुख्य एवं बैक परीक्षा) के संदर्भ में विद्यार्थियों हेतु</a></span></span>
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_news_ticker-block_1_2"  class="views_slideshow_cycle_slide views_slideshow_slide views-row-3 views_slideshow_cycle_hidden views-row-odd">
+      <div  class="views-row views-row-2 views-row-odd">
+  <span><span class="lupdates"><a href="/announcement/2026/02/5696" hreflang="en">सूचना: गोविन्द बल्लभ पन्त कृषि एवं प्रौद्योगिकी विश्वविद्यालय, पंतनगर में खेल प्रतियोगिता से संबंधित</a></span></span>
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_news_ticker-block_1_3"  class="views_slideshow_cycle_slide views_slideshow_slide views-row-4 views_slideshow_cycle_hidden views-row-even">
+      <div  class="views-row views-row-3 views-row-even">
+  <span><span class="lupdates"><a href="/announcement/2026/02/5695" hreflang="en">Notice for Admission to Ph.D. Programme-2026 </a></span></span>
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_news_ticker-block_1_4"  class="views_slideshow_cycle_slide views_slideshow_slide views-row-5 views_slideshow_cycle_hidden views-row-odd">
+      <div  class="views-row views-row-4 views-row-odd">
+  <span><span class="lupdates"><a href="/announcement/2026/02/5692" hreflang="en">सूचना: समाज विज्ञान विद्याशाखा की शोध उपाधि समिति (RDC) से सम्‍बन्धित</a></span></span>
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_news_ticker-block_1_5"  class="views_slideshow_cycle_slide views_slideshow_slide views-row-6 views_slideshow_cycle_hidden views-row-even">
+      <div  class="views-row views-row-5 views-row-even">
+  <span><span class="lupdates"><a href="/announcement/2026/02/5689" hreflang="en">सूचना : सहायक होमस्टे प्रबंधक (Assistant Homestay Manager) पाठ्यक्रम में प्रवेश हेतु  Guidance/Counselling फॉर्म</a></span></span>
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_news_ticker-block_1_6"  class="views_slideshow_cycle_slide views_slideshow_slide views-row-7 views_slideshow_cycle_hidden views-row-odd">
+      <div  class="views-row views-row-6 views-row-odd">
+  <span><span class="lupdates"><a href="/announcement/2026/02/5688" hreflang="en">सूचना: एम0बी0ए0/एम0सी0ए0/एम0टी0टी0एम0/एम0ए0 योग/बी0ए0 योग (ऑनर्स) प्रवेश परीक्षा की तिथि विस्तार एवं प्रस्तावित प्रवेश परीक्षा की तिथि के संबंध में I</a></span></span>
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_news_ticker-block_1_7"  class="views_slideshow_cycle_slide views_slideshow_slide views-row-8 views_slideshow_cycle_hidden views-row-even">
+      <div  class="views-row views-row-7 views-row-even">
+  <span><span class="lupdates"><a href="/announcement/2026/02/5686" hreflang="en">सूचना: गणित विभाग के पीएच0डी0 शोधार्थी राधा नामांकन संख्या 17121376 की शोध ग्रन्थि प्रस्तुेतिकरण हेतु पूर्व-परीक्षा (Pre-Submission) से संबंधित</a></span></span>
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_news_ticker-block_1_8"  class="views_slideshow_cycle_slide views_slideshow_slide views-row-9 views_slideshow_cycle_hidden views-row-odd">
+      <div  class="views-row views-row-8 views-row-odd">
+  <span><span class="lupdates"><a href="/announcement/2026/02/5685" hreflang="en">Notice: Directorate of Research &amp; Innovation 3 days Research Review Meeting </a></span></span>
+</div>
+
+  </div>
+
+     <div id="views_slideshow_cycle_div_news_ticker-block_1_9"  class="views_slideshow_cycle_slide views_slideshow_slide views-row-10 views_slideshow_cycle_hidden views-row-even">
+      <div  class="views-row views-row-9 views-row-even views-row-last">
+  <span><span class="lupdates"><a href="/announcement/2026/02/5683" hreflang="en">Notice: Industrial Training or Project Report for Department of School of Tourism, Hospitality and Hotel Management</a></span></span>
+</div>
+
+  </div>
+
+  </div>
+
+</div>
+
+
+        </div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+</div>	         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				    <div style="background-repeat: no-repeat;background-position:center top;background-size: 100%;" class="gva-parallax-inner skrollable skrollable-between bg-size-width-100" data-bottom-top="top: -40%;" data-top-bottom="top: 20%;"></div>
+			  			</div>  
+				  	<div class="gbb-row-wrapper section row-first-level  gbb-row  bg-size-cover"  style="margin-top:25px; margin-bottom:30px"  >
+		  			    	<div class="bb-inner remove_padding">  
+		      	<div class="bb-container container">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-8 col-lg-8 col-md-8 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class="column-content  " ><p><img style="margin-top: 6px;" src="/sites/default/files/inline-images/new.gif" /><strong><a href="http://admdesk.uou.ac.in/onlineadmitcard.aspx">Download Admit card for December-2025 Exam</a> </strong></p>
+<p><img style="margin-top: 6px;" src="/sites/default/files/inline-images/new.gif" /><strong><a href="/announcement/2026/01/5656">सूचना: शीतकालीन परीक्षा सत्र दिसम्बर-2025 की परीक्षाओं का स्&zwj;थायी परीक्षा कार्यक्रम (Final Exam Date Sheet )</a> </strong></p>
+<p><img style="margin-top: 6px;" src="/sites/default/files/inline-images/new.gif" /><strong><a href="/entrance-exam"> Entrance Exam Application for MBA/MCA/MTTM/B. A. YOGA (HONS) &amp; M.A. YOGA </a> </strong></p>
+<p>&nbsp;</p></div><div class=" clearfix widget gsc-block-drupal title-align-left  hidden-title-off remove-margin-on text-dark" ><div id="block-quicktabshometabs" class="block block-quicktabs block-quicktabs-blockhome-tabs no-title">
+  
+    
+      <div class="content block-content">
+      <div class="quicktabs-wrapper on-the-gray" id="quicktabs-home_tabs"><ul class="quicktabs-tabs" role="tablist"><li role="tab" aria-controls="quicktabs-tabpage-home_tabs-0" aria-selected="true" id="quicktabs-tab-home_tabs-0" tabIndex="-1" class="active announcements" tabindex="0"><a href="/quicktabs/nojs/home_tabs/0" class="quicktabs-loaded" data-quicktabs-tab-index="0">Announcements</a></li><li role="tab" aria-controls="quicktabs-tabpage-home_tabs-1" aria-selected="false" id="quicktabs-tab-home_tabs-1" tabIndex="-1" class="admission-"><a href="/quicktabs/nojs/home_tabs/1" class="quicktabs-loaded" data-quicktabs-tab-index="1">Admission </a></li><li role="tab" aria-controls="quicktabs-tabpage-home_tabs-2" aria-selected="false" id="quicktabs-tab-home_tabs-2" tabIndex="-1" class="exam"><a href="/quicktabs/nojs/home_tabs/2" class="quicktabs-loaded" data-quicktabs-tab-index="2">Exam</a></li><li role="tab" aria-controls="quicktabs-tabpage-home_tabs-3" aria-selected="false" id="quicktabs-tab-home_tabs-3" tabIndex="-1" class="workshops"><a href="/quicktabs/nojs/home_tabs/3" class="quicktabs-loaded" data-quicktabs-tab-index="3">Workshops</a></li></ul><div class="quicktabs-main" id="quicktabs-container-home_tabs"><div id="quicktabs-tabpage-home_tabs-0" class="quicktabs-tabpage" role="tabpanel" aria-labelledby="quicktabs-tab-home_tabs-0" tabindex="0">
+<div class="quicktabs-block-title"></div>
+<div><div class="views-element-container"><div class="gva-view js-view-dom-id-f6bd6ea690dfb77032e9000a4d25723a2e872e3f186522d90db4b96cf72b020b">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="item-list">
+  
+  <ul>
+
+          <li class="view-list-item" ><div class="views-field views-field-nothing"><span class="field-content"><a href="/announcement/2026/02/5696" hreflang="en">सूचना: गोविन्द बल्लभ पन्त कृषि एवं प्रौद्योगिकी विश्वविद्यालय, पंतनगर में खेल प्रतियोगिता से संबंधित</a>  | <time datetime="2026-02-20T12:00:00Z">20 Feb, 2026</time>
+</span></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-nothing"><span class="field-content"><a href="/announcement/2026/02/5698" hreflang="en"> सूचना: बी.एड. (ODL) चतुर्थ सेमेस्टर EPC-2, EPC-3 एवं EPC-4, तथा CPS-19 (मुख्य एवं बैक परीक्षा) के संदर्भ में विद्यार्थियों हेतु</a>  | <time datetime="2026-02-20T12:00:00Z">20 Feb, 2026</time>
+</span></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-nothing"><span class="field-content"><a href="/announcement/2026/02/5699" hreflang="en">सूचना :ऑनलाइन प्रवेश की अन्तिम तिथि 26 फ़रवरी 2026 तक विस्तारित</a>  | <time datetime="2026-02-20T12:00:00Z">20 Feb, 2026</time>
+</span></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-nothing"><span class="field-content"><a href="/announcement/2026/02/5695" hreflang="en">Notice for Admission to Ph.D. Programme-2026 </a>  | <time datetime="2026-02-17T12:00:00Z">17 Feb, 2026</time>
+</span></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-nothing"><span class="field-content"><a href="/announcement/2026/02/5692" hreflang="en">सूचना: समाज विज्ञान विद्याशाखा की शोध उपाधि समिति (RDC) से सम्‍बन्धित</a>  | <time datetime="2026-02-17T12:00:00Z">17 Feb, 2026</time>
+</span></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-nothing"><span class="field-content"><a href="/announcement/2026/02/5688" hreflang="en">सूचना: एम0बी0ए0/एम0सी0ए0/एम0टी0टी0एम0/एम0ए0 योग/बी0ए0 योग (ऑनर्स) प्रवेश परीक्षा की तिथि विस्तार एवं प्रस्तावित प्रवेश परीक्षा की तिथि के संबंध में I</a>  | <time datetime="2026-02-16T12:00:00Z">16 Feb, 2026</time>
+</span></div></li>
+    
+  </ul>
+
+</div>
+
+    
+
+  
+  <div class="more-link"><a href="/announcement">more</a></div>
+
+
+  
+  
+</div>
+</div>
+</div>
+</div>
+<div id="quicktabs-tabpage-home_tabs-1" class="quicktabs-tabpage quicktabs-hide" role="tabpanel" aria-labelledby="quicktabs-tab-home_tabs-1" tabindex="0">
+<div class="quicktabs-block-title"></div>
+<div><div class="views-element-container"><div class="gva-view js-view-dom-id-de908a6c24d35c70f7feec19cbf3ddfc3a49cb509f25a32c689f5ca5e30da578">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="item-list">
+  
+  <ul>
+
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/02/5699" hreflang="en">सूचना :ऑनलाइन प्रवेश की अन्तिम तिथि 26 फ़रवरी 2026 तक विस्तारित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-02-20T12:00:00Z">20 Feb, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/02/5659" hreflang="en">सूचना: सत्र जुलाई 2025 में DPHCN एवं CFN के कार्यक्रम/पाठ्यक्रमों में पंजीकृत शिक्षार्थियों सम्बंधित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-02-01T12:00:00Z">1 Feb, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5658" hreflang="en">सूचना :ऑनलाइन प्रवेश की अन्तिम तिथि 20 फ़रवरी 2026 तक विस्तारित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-31T12:00:00Z">31 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5645" hreflang="en">सूचना : बी.एड. व एम.एड. विशेष शिक्षा में प्रवेश हेतु </a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-27T12:00:00Z">27 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/12/5533" hreflang="en">प्रवेश प्रारंभ सूचना: शैक्षणिक सत्र जनवरी 2026</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-12-31T12:00:00Z">31 Dec, 2025</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2025/12/5514" hreflang="en">सूचना: पुनः पंजीकरण बैक से संबंधित</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2025-12-28T12:00:00Z">28 Dec, 2025</time>
+</span></span></li>
+    
+  </ul>
+
+</div>
+
+    
+
+  
+  <div class="more-link"><a href="/admissions">more</a></div>
+
+
+  
+  
+</div>
+</div>
+</div>
+</div>
+<div id="quicktabs-tabpage-home_tabs-2" class="quicktabs-tabpage quicktabs-hide" role="tabpanel" aria-labelledby="quicktabs-tab-home_tabs-2" tabindex="0">
+<div class="quicktabs-block-title"></div>
+<div><div class="views-element-container"><div class="gva-view js-view-dom-id-86c032cbd37a74bd0881c3fa474dda018c99d0923b2e936d7528e90e80a71f44">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="item-list">
+  
+  <ul>
+
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5657" hreflang="en">सूचना: एम0बी0ए0/एम0सी0ए0/ए0टी0टी0एम0/एम0ए0 योग/बी0ए0 योग (ऑनर्स) प्रवेश परीक्षा की तिथि विस्तार के संबंध में।</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-31T12:00:00Z">31 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5656" hreflang="en">सूचना: शीतकालीन परीक्षा सत्र दिसम्बर-2025 की परीक्षाओं का स्‍थायी परीक्षा कार्यक्रम (Final Exam Date Sheet )</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-31T12:00:00Z">31 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5649" hreflang="en">सूचना: विश्वविद्यालय की ग्रीष्मकालीन परीक्षा सत्र जून- 2025 से संबंधित परीक्षाओं में अनुचित साधन प्रयोग (UFM) में सम्मिलित हुए शिक्षर्थियों के संबंध में।</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-28T12:00:00Z">28 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5644" hreflang="en">Notice : Tentative Exam Datesheet February-2026</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-26T12:00:00Z">26 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5625" hreflang="en">सूचना: सत्र जून-2025 की परीक्षाओं हेतु स्क्रूटनी का परीक्षाफल</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-19T12:00:00Z">19 Jan, 2026</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5590" hreflang="en">सूचना: एम0ए0 योग/बी0ए0 योग ऑनर्स कार्यक्रम में प्रवेश परीक्षा आवेदन किये जाने के संबध मे।</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-06T12:00:00Z">6 Jan, 2026</time>
+</span></span></li>
+    
+  </ul>
+
+</div>
+
+    
+
+  
+  <div class="more-link"><a href="/exam">more</a></div>
+
+
+  
+  
+</div>
+</div>
+</div>
+</div>
+<div id="quicktabs-tabpage-home_tabs-3" class="quicktabs-tabpage quicktabs-hide" role="tabpanel" aria-labelledby="quicktabs-tab-home_tabs-3" tabindex="0">
+<div class="quicktabs-block-title"></div>
+<div><div class="views-element-container"><div class="gva-view js-view-dom-id-2d993675d50ed8ded9c436a8210b8cf3943f2d9f804689d45586ac285169421f">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="item-list">
+  
+  <ul>
+
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5637" hreflang="en">Notice: Workshop Schedule for MLIS-25  for Library and Information Communication Technology (MLIS-105)</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-23T12:00:00Z">2026-01-23</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5634" hreflang="en">सूचना: बीएड ODL प्रथम सेमेस्टर हेतु 06 दिवसीय अनिवार्य कार्यशाला</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-22T12:00:00Z">2026-01-22</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5624" hreflang="en">Notice: Schedule for M.A Music Workshop</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-19T12:00:00Z">2026-01-19</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5623" hreflang="en">Notice: 2 days Workshop schedule for Department of Political Science and Public Administration</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-17T12:00:00Z">2026-01-17</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5617" hreflang="en">Notice: Workshop / Skill Component Notice [Jan 19- 24 Jan , 2025 (I &amp; II Semester) for various Certificate Programmes offered by the School of Vocational Studies</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-17T12:00:00Z">2026-01-17</time>
+</span></span></li>
+          <li class="view-list-item" ><span class="views-field views-field-title"><span class="field-content"><a href="/announcement/2026/01/5615" hreflang="en"> Notice : Schedule for Practical Workshop &amp; Exam of Geoinformatics Subject M.Sc./DGIS/CGIS Semester-I, II &amp; III - Main &amp; Back (Online Mode)</a></span></span> | <span class="views-field views-field-field-announcement-date"><span class="field-content"><time datetime="2026-01-15T12:00:00Z">2026-01-15</time>
+</span></span></li>
+    
+  </ul>
+
+</div>
+
+    
+
+  
+  <div class="more-link"><a href="/workshop">more</a></div>
+
+
+  
+  
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+    </div>
+  </div>
+</div><div class="column-content  " ><p style="text-align: center;"><iframe title="YouTube video player" src="https://www.youtube.com/embed/YfreIcMHTpA?si=uofgtZYfkqL3sAVd" width="560" height="315" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-4 col-lg-4 col-md-4 col-sm-12 col-xs-12  " style="padding-top:15px; padding-left:-5px; padding-right:-5px; background-color:#fdfbe4">
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           		  	<div class="gbb-row-wrapper section  gbb-row  bg-size-cover"  style="background-color:#fdfbe4"  >
+		  			    	<div class="bb-inner remove_margin remove_padding remove_padding_col">  
+		      	<div class="bb-container container">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class="column-content  " ><div align="center"><img style="border: 1px solid #ddd; border-radius: 4px; padding: 2px;" src="/sites/default/files/people/2021/2021091491_0.jpg" width="109" height="121" /><br /><strong><a href="/chancellor">Lt. Gen. Gurmit Singh, PVSM, UYSM, AVSM, VSM (Retd.)</a><br /><span style="font-size: 11px;">Governor of Uttarakhand and Chancellor of University</span></strong></div></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-6 col-lg-6 col-md-6 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class="column-content  " ><div style="padding-top: 3px;" align="center"><a href="/message-vice-chancellor"><img style="border: 1px solid #ddd; border-radius: 4px; padding: 2px; height: 132px;" src="/sites/default/files/2025-07/vc-111.jpg" width="109px" height="132px" /></a><br /><strong><a href="#">Prof. Navin Chandra Lohani</a><br /><span style="font-size: 12px;">Vice Chancellor</span></strong></div></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				</div>  
+		<div class="column-content  " ><hr />
+<h5 style="text-align: center;">||उत्तराखंड के मा. राज्यपाल एवं विश्वविद्यालय के कुलाधिपति लेफ्टिनेंट जनरल गुरमीत सिंह जी का संबोधन |||</h5>
+<p><iframe title="YouTube video player" src="https://www.youtube.com/embed/Inl4kpDHoR4?si=3Sm3LuANvpc-wDWk" width="100%" height="280" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p></div><div class="column-content  " ><div class="info-box">
+<div class="info-heading"><strong>Special Learner Support Centre for Army Personnel</strong></div>
+<div class="info-content">
+<p><a href="/scd?scid=12093"><strong>12093</strong> Bengal Engineer Group and Centre, Roorkee</a></p>
+<p><a href="/scd?scid=17077"><strong>17077</strong> Kumaon Regimental Center, Ranikhet</a></p>
+</div>
+</div></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				</div>  
+				  	<div class="gbb-row-wrapper section row-first-level  gbb-row  bg-size-cover"  style="margin-top:15px; margin-bottom:15px"  >
+		  			    	<div class="bb-inner remove_padding">  
+		      	<div class="bb-container container">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class=" clearfix widget gsc-block-drupal title-align-left  hidden-title-off remove-margin-on text-dark" ><div class="views-element-container block block-views block-views-blockstudent-services-block-1 no-title" id="block-views-block-student-services-block-1">
+  
+    
+      <div class="content block-content">
+      <div><div class="gva-view js-view-dom-id-15e147bb4cf702cecd53555a68de09f3456217846a590c5ac83bf4b39d9cf984">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="owl-carousel init-carousel-owl" data-items="5" data-items_lg="4" data-items_md="3" data-items_sm="2" data-items_xs="1" data-loop="1" data-speed="200" data-auto_play="1" data-auto_play_speed="1000" data-auto_play_timeout="3000" data-auto_play_hover="1" data-navigation="1" data-rewind_nav="0" data-pagination="0" data-mouse_drag="1" data-touch_drag="1">
+   
+   
+             <div class="item">
+            <div><div class="views-field views-field-title"><span class="field-content"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><div class="fontawesome-icons">
+      <div class="fontawesome-icon">
+  <span class="fas fa-pencil fa-3x" data-fa-transform="" data-fa-mask=""></span>
+</div>
+
+  </div>
+</div>
+            <div class="content-inner"><a href="/exam-dept ">
+				<div class="title"><h4>Exam</h4></div>
+				<div class="desc">Click here</div></a>
+			</div>
+		</div>
+    </div>
+</div></span></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-title"><span class="field-content"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><div class="fontawesome-icons">
+      <div class="fontawesome-icon">
+  <span class="fas fa-file-signature fa-3x" data-fa-transform="" data-fa-mask=""></span>
+</div>
+
+  </div>
+</div>
+            <div class="content-inner"><a href="/admission ">
+				<div class="title"><h4>Admission</h4></div>
+				<div class="desc">Click here</div></a>
+			</div>
+		</div>
+    </div>
+</div></span></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-title"><span class="field-content"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><div class="fontawesome-icons">
+      <div class="fontawesome-icon">
+  <span class="fas fa-file-archive fa-3x" data-fa-transform="" data-fa-mask=""></span>
+</div>
+
+  </div>
+</div>
+            <div class="content-inner"><a href="/assignment ">
+				<div class="title"><h4>Assignments</h4></div>
+				<div class="desc">Click here</div></a>
+			</div>
+		</div>
+    </div>
+</div></span></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-title"><span class="field-content"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><div class="fontawesome-icons">
+      <div class="fontawesome-icon">
+  <span class="fas fa-id-badge fa-3x" data-fa-transform="" data-fa-mask=""></span>
+</div>
+
+  </div>
+</div>
+            <div class="content-inner"><a href="https://oneview.uou.ac.in/ ">
+				<div class="title"><h4>Student Oneview</h4></div>
+				<div class="desc">View details</div></a>
+			</div>
+		</div>
+    </div>
+</div></span></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-title"><span class="field-content"><div class="boxshadows">
+<div class="item">
+<div class="header-info">
+            <div class="sservice-icon"><div class="fontawesome-icons">
+      <div class="fontawesome-icon">
+  <span class="fas fa-file-download fa-3x" data-fa-transform="" data-fa-mask=""></span>
+</div>
+
+  </div>
+</div>
+            <div class="content-inner"><a href="/forms ">
+				<div class="title"><h4>Essential Forms</h4></div>
+				<div class="desc">Click here</div></a>
+			</div>
+		</div>
+    </div>
+</div></span></div></div>
+         </div>
+    
+</div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+</div>	         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				</div>  
+				  	<div class="gbb-row-wrapper section row-first-level  gbb-row  bg-size-cover"  style="background-color:#d4f1ff"  >
+		  			    	<div class="bb-inner remove_margin remove_padding remove_padding_col">  
+		      	<div class="bb-container container">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  " style="padding-top:28px">
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	                    <div class="widget gsc-heading  align-center style-1 text-dark " >
+            <div class="heading-top">
+                              <h2 class="title fsize-28 fw-00"><span>Introductory Videos (UOU Academic)</span></h2>            </div>
+            <div class="heading-line no-heading-line"></div>                     </div>
+         <div class="clearfix"></div>
+         	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-3 col-lg-3 col-md-6 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class="column-content  " ><p><iframe title="YouTube video player" src="https://www.youtube.com/embed/Feg2u2DjCOY?si=YrjEQeHsPQqMxL_M" width="280" height="200" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-3 col-lg-3 col-md-6 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class="column-content  " ><p><iframe title="YouTube video player" src="https://www.youtube.com/embed/24W1GZ1vwUY?si=gDp_EaWC2uyWeguG" width="280" height="200" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-3 col-lg-3 col-md-6 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class="column-content  " ><p><iframe title="YouTube video player" src="https://www.youtube.com/embed/RPEm0YPe4EY?si=Orp1o_pFPsm_Ld0P" width="280" height="200" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-3 col-lg-3 col-md-6 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class="column-content  " ><p><iframe title="YouTube video player" src="https://www.youtube.com/embed/O_4sg-nT4Zc?si=i56ADhvQeEQf-w_I" width="280" height="200" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           
+         <style rel="stylesheet">
+            #button-liokycreqaqm{color:#000;border-color:#000;}            #button-liokycreqaqm:hover{}         </style>
+
+         <div class="clearfix"></div>
+         <a href="https://uou.ac.in/introductory-videos" class="gsc-button   medium " id="button-liokycreqaqm" >
+            View All         </a> 
+
+         	         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				</div>  
+				  	<div class="gbb-row-wrapper section row-first-level  gbb-row  bg-size-cover"  style="margin-top:20px; margin-bottom:20px"  >
+		  			    	<div class="bb-inner remove_margin remove_padding remove_padding_col">  
+		      	<div class="bb-container container">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	                    <div class="widget gsc-heading  align-center style-1 text-dark " >
+            <div class="heading-top">
+                              <h2 class="title fsize-28 fw-00"><span>Latest Updates</span></h2>            </div>
+            <div class="heading-line no-heading-line"></div>                     </div>
+         <div class="clearfix"></div>
+         <div><div class="widget block clearfix gsc-block-view  gsc-block-drupal block-view title-align-left  text-dark remove-margin-off" ><div class="views-element-container"><div class="post-style-grid post-slideset gva-view js-view-dom-id-f4a051fb74b3ab8761a65328fe1ecb1a42d26b6ba384e513579d05d5167857c9">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="gva-view-grid">
+   
+  
+  <div class="gva-view-grid-inner lg-block-grid-3 md-block-grid-3 sm-block-grid-2 xs-block-grid-2">
+
+            <div class="item-columns">
+          <div><div class="views-field views-field-nothing"><span class="field-content"><div class="post-block">
+      <div class="post-image">
+            
+<div class="item-image">
+  <a href="/antararaasataraiya-maatarbhaasaa-daivasa-2026-kaarayakarama"><img loading="eager" src="/sites/default/files/styles/normal_size/public/2026-02/WhatsApp%20Image%202026-02-20%20at%2018.52.33.jpeg?itok=oC97logB" alt="a" typeof="Image" />
+
+</a>
+</div>
+
+      </div>
+      <div class="post-content text-left">
+            <div class="post-title"> <a href="/antararaasataraiya-maatarbhaasaa-daivasa-2026-kaarayakarama" hreflang="en">अंतरराष्ट्रीय मातृभाषा दिवस- 2026 कार्यक्रम</a> </div>            
+            <div class="post-meta">
+                    <span class="post-created"><time datetime="2026-02-20T19:14:14+05:30">20 Feb 26</time>
+ &nbsp;</span> 
+	     </div>
+             
+       </div>
+</div></span></div></div>
+        </div>
+            <div class="item-columns">
+          <div><div class="views-field views-field-nothing"><span class="field-content"><div class="post-block">
+      <div class="post-image">
+            
+<div class="item-image">
+  <a href="/yauujaisai-maanakaon-kae-anaurauupa-paaradarasai-paiecadai-paravaesa-parakaraiyaa-saurauu-saodha"><img loading="eager" src="/sites/default/files/styles/normal_size/public/2026-02/WhatsApp%20Image%202026-02-17%20at%203.58.10%20PM.jpeg?itok=_KIPQWUa" alt="पीएचडी प्रवेश व शोध कार्यशाला के माध्यम से गुणवत्ता संवर्धन की पहल" typeof="Image" />
+
+</a>
+</div>
+
+      </div>
+      <div class="post-content text-left">
+            <div class="post-title"> <a href="/yauujaisai-maanakaon-kae-anaurauupa-paaradarasai-paiecadai-paravaesa-parakaraiyaa-saurauu-saodha" hreflang="en">यूजीसी मानकों के अनुरूप पारदर्शी पीएचडी प्रवेश प्रक्रिया शुरू, शोध उत्कृष्टता को नई दिशा देगा यूओयू</a> </div>            
+            <div class="post-meta">
+                    <span class="post-created"><time datetime="2026-02-17T16:51:41+05:30">17 Feb 26</time>
+ &nbsp;</span> 
+	     </div>
+             
+       </div>
+</div></span></div></div>
+        </div>
+            <div class="item-columns">
+          <div><div class="views-field views-field-nothing"><span class="field-content"><div class="post-block">
+      <div class="post-image">
+            
+<div class="item-image">
+  <a href="/dainaanka-17-pharavarai-kao-vaidhai-vaidayaa-saakhaa-kae-samanavayaka-daokatara-daipaankaura-jaosai"><img loading="eager" src="/sites/default/files/styles/normal_size/public/2026-02/WhatsApp%20Image%202026-02-17%20at%204.05.00%20PM.jpeg?itok=kJrvWD1Q" alt="दिनांक 17 फरवरी को विधि विद्या शाखा के समन्वयक डॉक्टर दीपांकुर जोशी" typeof="Image" />
+
+</a>
+</div>
+
+      </div>
+      <div class="post-content text-left">
+            <div class="post-title"> <a href="/dainaanka-17-pharavarai-kao-vaidhai-vaidayaa-saakhaa-kae-samanavayaka-daokatara-daipaankaura-jaosai" hreflang="en">दिनांक 17 फरवरी को विधि विद्या शाखा के समन्वयक डॉक्टर दीपांकुर जोशी द्वारा डॉक्टर आर एस तोलिया राज्य प्रशासनिक अकादमी नैनीताल में बिहार से आये प्रशिक्षुओं  के बैच को सूचना के अधिकार पर विशेष आमंत्रित व्याख्यान दिया गया </a> </div>            
+            <div class="post-meta">
+                    <span class="post-created"><time datetime="2026-02-17T16:48:22+05:30">17 Feb 26</time>
+ &nbsp;</span> 
+	     </div>
+             
+       </div>
+</div></span></div></div>
+        </div>
+            <div class="item-columns">
+          <div><div class="views-field views-field-nothing"><span class="field-content"><div class="post-block">
+      <div class="post-image">
+            
+<div class="item-image">
+  <a href="/yauuoyauu-maen-asaisataenta-haoma-satae-maainaejara-paathayakarama-kae-laie-avaedana-saurauu"><img loading="eager" src="/sites/default/files/styles/normal_size/public/2026-02/%E0%A4%85%E0%A4%AE%E0%A4%B0%20%E0%A4%89%E0%A4%9C%E0%A4%BE%E0%A4%B2%E0%A4%BE%2017.02.26_3.jpg?itok=iJ7xGknE" alt="अमर उजाला" typeof="Image" />
+
+</a>
+</div>
+
+      </div>
+      <div class="post-content text-left">
+            <div class="post-title"> <a href="/yauuoyauu-maen-asaisataenta-haoma-satae-maainaejara-paathayakarama-kae-laie-avaedana-saurauu" hreflang="en">यूओयू में असिस्टेंट होम स्टे मैनेजर पाठ्यक्रम के लिए आवेदन शुरू</a> </div>            
+            <div class="post-meta">
+                    <span class="post-created"><time datetime="2026-02-17T11:57:17+05:30">17 Feb 26</time>
+ &nbsp;</span> 
+	     </div>
+             
+       </div>
+</div></span></div></div>
+        </div>
+            <div class="item-columns">
+          <div><div class="views-field views-field-nothing"><span class="field-content"><div class="post-block">
+      <div class="post-image">
+            
+<div class="item-image">
+  <a href="/paraesa-vaijanapatai-yauuoyauu-maen-bainaa-paraikasaa-kae-hai-maila-sakaegaa-paiecadai-maen"><img loading="eager" src="/sites/default/files/styles/normal_size/public/2026-02/Amar%20Ujala%2016.2.2026.jpeg?itok=2FLzP2lE" alt="अमर उजाला" typeof="Image" />
+
+</a>
+</div>
+
+      </div>
+      <div class="post-content text-left">
+            <div class="post-title"> <a href="/paraesa-vaijanapatai-yauuoyauu-maen-bainaa-paraikasaa-kae-hai-maila-sakaegaa-paiecadai-maen" hreflang="en">प्रेस विज्ञप्ति: यूओयू में बिना परीक्षा के ही मिल सकेगा पीएचडी में प्रवेश ।</a> </div>            
+            <div class="post-meta">
+                    <span class="post-created"><time datetime="2026-02-17T11:54:48+05:30">17 Feb 26</time>
+ &nbsp;</span> 
+	     </div>
+             
+       </div>
+</div></span></div></div>
+        </div>
+            <div class="item-columns">
+          <div><div class="views-field views-field-nothing"><span class="field-content"><div class="post-block">
+      <div class="post-image">
+            
+<div class="item-image">
+  <a href="/saaikasanaika-sansathaanaon-maen-vaidayaarathaiyaon-evan-karamacaaraiyaon-kai-saurakasaa"><img loading="eager" src="/sites/default/files/styles/normal_size/public/2026-02/%E0%A4%85%E0%A4%AE%E0%A4%B0%20%E0%A4%89%E0%A4%9C%E0%A4%BE%E0%A4%B2%E0%A4%BE%2012.02.2026.jpg?itok=qq_G37rN" alt="शैक्षणिक संस्थानों में विद्यार्थियों एवं कर्मचारियों की सुरक्षा सुनिश्चित करने हेतु सुदृढ़ आपदा प्रबंधन ढांचे की स्थापना अनिवार्य है। — सूर्य प्रकाश" typeof="Image" />
+
+</a>
+</div>
+
+      </div>
+      <div class="post-content text-left">
+            <div class="post-title"> <a href="/saaikasanaika-sansathaanaon-maen-vaidayaarathaiyaon-evan-karamacaaraiyaon-kai-saurakasaa" hreflang="en">शैक्षणिक संस्थानों में विद्यार्थियों एवं कर्मचारियों की सुरक्षा सुनिश्चित करने हेतु सुदृढ़ आपदा प्रबंधन ढांचे की स्थापना अनिवार्य है। — सूर्य प्रकाश</a> </div>            
+            <div class="post-meta">
+                    <span class="post-created"><time datetime="2026-02-12T10:56:42+05:30">12 Feb 26</time>
+ &nbsp;</span> 
+	     </div>
+             
+       </div>
+</div></span></div></div>
+        </div>
+      </div>
+    
+</div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+</div></div>		  	<div class="gbb-row-wrapper section  gbb-row  bg-size-cover"  style=""  >
+		  			    	<div class="bb-inner remove_margin remove_padding remove_padding_col">  
+		      	<div class="bb-container container">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-4 col-lg-4 col-md-4 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-4 col-lg-4 col-md-4 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           
+         <style rel="stylesheet">
+            #button-xrizq09sbmy4{color:#000;border-color:#000;}            #button-xrizq09sbmy4:hover{}         </style>
+
+         <div class="clearfix"></div>
+         <a href="https://uou.ac.in/latest-updates" class="gsc-button   medium " id="button-xrizq09sbmy4" >
+            View All         </a> 
+
+         	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-4 col-lg-4 col-md-4 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           	         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				</div>  
+			         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				</div>  
+				  	<div class="gbb-row-wrapper section row-first-level  gbb-row  bg-size-default"  style="padding-top:30px; padding-bottom:30px; background-color:#f3f3f3"  data-onepage-title="Portfolio">
+		  			    	<div class="bb-inner remove_padding">  
+		      	<div class="bb-container container">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-3 col-lg-3 col-md-6 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class=" clearfix widget gsc-block-drupal title-align-left title hidden-title-off remove-margin-on text-dark" ><div id="block-gavias-facdori-importantdates" class="block block-block-content block-block-content256702db-98d0-4ee3-aa87-5427f45de58e">
+  
+      <h2 class="block-title" ><span>Important Dates</span></h2>
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div>
+<div class="impdatesbox">
+<div class="square-box1">
+<div class="square-content">Jan 1st</div>
+
+<div class="impcont">Admission Starts: Jan-2026</div>
+</div>
+</div>
+
+<div class="impdatesbox">
+<div class="square-box1">
+<div class="square-content2">
+Feb 26th</div>
+
+<div class="impcont">Last Date: Admission </div>
+</div>
+</div>
+
+<div class="impdatesbox">
+<div class="square-box1">
+<div class="square-content">Feb 28th</div>
+
+<div class="impcont">Online Assignment Last Date</div>
+</div>
+</div>
+
+<div class="impdatesbox">
+<div class="square-box1">
+<div class="square-content2">Jan 12th</div>
+
+<div class="impcont">10th Convocation</div>
+</div>
+</div>
+</div>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+</div>	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-4 col-lg-4 col-md-4 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class=" clearfix widget gsc-block-drupal title-align-left title hidden-title-on remove-margin-on text-dark" ><div class="views-element-container block block-views block-views-blockpress-block-1" id="block-gavias-facdori-views-block-press-block-1">
+  
+      <h2 class="block-title" ><span>UOU in Press</span></h2>
+    
+      <div class="content block-content">
+      <div><div class="gva-view js-view-dom-id-e37ab5cafb2b86f01ddb0b86daebf6939598234b75b11aca9fdea7d26fdfbdda">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="views-press">
+  
+  <ul>
+
+          <li class="view-list-item" ><div class="views-field views-field-title"><span class="field-content"><a href="/press/2026/01/5613" hreflang="en"> यूओयू का १०वां दीक्षांत समारोह संपन्न हुआ</a></span></div><div class="views-field views-field-field-press-date"><div class="field-content">Hindustan : <time datetime="2026-01-13T12:00:00Z">13 Jan, 2026</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-title"><span class="field-content"><a href="/press/2026/01/5599" hreflang="en">यूओयू में 12 जनवरी को होने वाले दीक्षांत समारोह मे राज्यपाल जी होंगे मुख्य अतिथि</a></span></div><div class="views-field views-field-field-press-date"><div class="field-content">Hindustan : <time datetime="2026-01-09T12:00:00Z">9 Jan, 2026</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-title"><span class="field-content"><a href="/press/2026/01/5598" hreflang="en">यूओयू में पुराने सरकारी वाहन को मिला लोक संस्कृति का नया रंग</a></span></div><div class="views-field views-field-field-press-date"><div class="field-content">Dainik Jagran : <time datetime="2026-01-09T12:00:00Z">9 Jan, 2026</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-title"><span class="field-content"><a href="/press/2025/12/5473" hreflang="en">यूओयू में दो दिवसीय कृषि एवं संबद्ध विज्ञान में नवाचार एवं वर्तमान प्रगति विषय पर अंतरराष्‍ट्रीय सम्‍मेलन ।</a></span></div><div class="views-field views-field-field-press-date"><div class="field-content">Hindustan : <time datetime="2025-12-16T12:00:00Z">16 Dec, 2025</time>
+</div></div></li>
+          <li class="view-list-item" ><div class="views-field views-field-title"><span class="field-content"><a href="/press/2025/12/5424" hreflang="en">यूओयू का दसवां दीक्षांत समारोह 12 जनवरी को</a></span></div><div class="views-field views-field-field-press-date"><div class="field-content">Hindustan : <time datetime="2025-12-05T12:00:00Z">5 Dec, 2025</time>
+</div></div></li>
+    
+  </ul>
+
+</div>
+
+    
+
+  
+  <div class="more-link"><a href="/press">more</a></div>
+
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+</div>	         </div>  
+	      </div>
+        
+	    </div>
+	   		<div  class="gsc-column col-xl-5 col-lg-5 col-md-5 col-sm-12 col-xs-12  " style="padding-top:15px; padding-bottom:15px; background-color:#ffaa01">
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div class=" clearfix widget gsc-block-drupal title-align-left  hidden-title-off remove-margin-on text-dark" ><div id="block-gavias-facdori-bookdistributionhelpline" class="block block-block-content block-block-contentb16f54a6-3fda-4e9a-a261-14bad9c76bb6 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div style="color:#000;padding:15px;"><h3 class="text-align-center">Book Distribution Helpline</h3><p class="text-align-center">(Timing 10am - 5pm : Mon- Sat)</p><table border="1" width="0" cellspacing="0" cellpadding="0"><tbody><tr><td width="180"><em><strong>Name</strong></em></td><td width="180"><strong>Region</strong></td><td style="vertical-align:top;" width="126"><strong>Phone&nbsp;</strong></td></tr><tr><td width="180"><em><span style="font-size:10pt;">Mr. Narendra Bhandari</span></em></td><td width="180"><em><span style="font-size:10pt;"><strong>Pithoragarh and Ranikhet</strong></span></em></td><td style="vertical-align:top;" width="126"><span style="font-size:10pt;">9568507027</span></td></tr><tr><td width="180"><em><span style="font-size:10pt;">Mr. Mohit Joshi</span></em></td><td width="180"><span style="font-size:10pt;"><strong>Haldwani and Karnprayag</strong></span></td><td style="vertical-align:top;" width="126"><span style="font-size:10pt;">8941986000</span></td></tr><tr><td width="180"><em><span style="font-size:10pt;">Mr. Nandan Adhikari</span></em></td><td width="180"><span style="font-size:10pt;"><strong>Dehradun and Uttarkashi</strong></span></td><td style="vertical-align:top;" width="126">8006841283</td></tr><tr><td width="180"><em><span style="font-size:10pt;">Mr. Rahul Singh Negi</span></em></td><td width="180"><em><span style="font-size:10pt;"><strong>Roorkee and Pauri</strong></span></em></td><td style="vertical-align:top;" width="126"><span style="font-size:10pt;">9720696608</span></td></tr><tr><td width="180"><em><span style="font-size:10pt;">Mr. Ajay Arya</span></em></td><td width="180"><em><span style="font-size:10pt;"><strong>Model Study Centre (16000)&nbsp; and daily issue</strong></span></em></td><td style="vertical-align:top;" width="126"><span style="font-size:10pt;">9719761634</span></td></tr></tbody></table><p class="text-align-center" style="margin-bottom:13px;text-indent:0.5in;"><span style="color:#2e2e2e;font-family:'Arial','sans-serif';font-size:11pt;line-height:115%;"><strong>Contact:</strong>&nbsp; 05946-286021&nbsp;&nbsp;&nbsp;&nbsp;</span></p><p class="text-align-center" style="margin-bottom:13px;text-indent:0.5in;"><span style="color:#2e2e2e;font-family:'Arial','sans-serif';font-size:11pt;line-height:115%;"><strong>E-mail:</strong> </span><a style="color:blue;text-decoration:underline;" href="/cdn-cgi/l/email-protection#5f322f3b3b1f2a302a713e3c713631" target="_blank" rel="noopener"><span style="font-family:'Arial','sans-serif';font-size:11pt;line-height:115%;"><strong><span class="__cf_email__" data-cfemail="bcd1ccd8d8fcc9d3c992dddf92d5d2">[email&#160;protected]</span></strong></span></a></p></div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+</div>	         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				</div>  
+				  	<div class="gbb-row-wrapper section row-first-level  gbb-row  bg-size-default"  style="padding-top:30px; padding-bottom:30px; background-color:#e9f6fd"  data-onepage-title="News & Videos">
+		  			    	<div class="bb-inner remove_padding">  
+		      	<div class="bb-container container">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	                    <div class="widget gsc-heading  align-center style-1 text-dark " >
+            <div class="heading-top">
+                              <h2 class="title fsize-24 fw-600"><span>Latest Events</span></h2>            </div>
+            <div class="heading-line no-heading-line"></div>                     </div>
+         <div class="clearfix"></div>
+         <div><div class="widget block clearfix gsc-block-view  gsc-block-drupal block-view title-align-left  text-dark remove-margin-off" ><div class="views-element-container"><div class="gva-view js-view-dom-id-779ea5abf32f4cb4ff5b7c5fac6900b3c2ce456e491e130fe922833b896569c2">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="owl-carousel init-carousel-owl" data-items="4" data-items_lg="4" data-items_md="3" data-items_sm="2" data-items_xs="1" data-loop="1" data-speed="200" data-auto_play="1" data-auto_play_speed="1000" data-auto_play_timeout="3000" data-auto_play_hover="1" data-navigation="1" data-rewind_nav="0" data-pagination="0" data-mouse_drag="1" data-touch_drag="1">
+   
+   
+             <div class="item">
+            <div><div class="views-field views-field-field-gallery-featured-image"><div class="field-content"><div class="boxshadowsg">
+<div class="item-image">
+  <a href="/gallery/79th-independence-day-celebration-2025"><img loading="lazy" src="/sites/default/files/styles/gallery_350x200_/public/Gallery/2025-08/534604532_1163949729092297_957936134350189386_n.jpg?itok=77Pi44Sq" alt="" typeof="Image" />
+
+</a>
+</div>
+ 
+<a href="/gallery/79th-independence-day-celebration-2025" hreflang="en">79th Independence Day Celebration 2025</a>
+</div></div></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-field-gallery-featured-image"><div class="field-content"><div class="boxshadowsg">
+<div class="item-image">
+  <a href="/gallery/maunsai-paraemacanda-jayantai-2025"><img loading="lazy" src="/sites/default/files/styles/gallery_350x200_/public/Gallery/2025-08/524997519_1150997300387540_7832436812051562852_n.jpg?itok=85SOvCkO" alt="" typeof="Image" />
+
+</a>
+</div>
+ 
+<a href="/gallery/maunsai-paraemacanda-jayantai-2025" hreflang="en">मुंशी प्रेमचंद जयंती-2025</a>
+</div></div></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-field-gallery-featured-image"><div class="field-content"><div class="boxshadowsg">
+<div class="item-image">
+  <a href="/gallery/kaaragaila-vaijaya-daivasa-2025-para-saradadhaanjalai-evan-varkasaaraopana-kaarayakarama"><img loading="lazy" src="/sites/default/files/styles/gallery_350x200_/public/Gallery/2025-07/DSC_6352.JPG?itok=X7RV8CJr" alt="" typeof="Image" />
+
+</a>
+</div>
+ 
+<a href="/gallery/kaaragaila-vaijaya-daivasa-2025-para-saradadhaanjalai-evan-varkasaaraopana-kaarayakarama" hreflang="en">कारगिल विजय दिवस-2025 पर श्रद्धांजलि एवं वृक्षारोपण कार्यक्रम</a>
+</div></div></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-field-gallery-featured-image"><div class="field-content"><div class="boxshadowsg">
+<div class="item-image">
+  <a href="/gallery/navanaiyaukata-maananaiya-kaulapatai-paraophaesara-navaina-canadara-laohanai-kae-savaagata"><img loading="lazy" src="/sites/default/files/styles/gallery_350x200_/public/Gallery/2025-07/DSC_6234.jpg?itok=d13PNb0e" alt="" typeof="Image" />
+
+</a>
+</div>
+ 
+<a href="/gallery/navanaiyaukata-maananaiya-kaulapatai-paraophaesara-navaina-canadara-laohanai-kae-savaagata" hreflang="en">नवनियुक्‍त माननीय कुलपति प्रो‍फेसर नवीन चन्‍द्र लोहनी के स्‍वागत समारोह </a>
+</div></div></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-field-gallery-featured-image"><div class="field-content"><div class="boxshadowsg">
+<div class="item-image">
+  <a href="/gallery/9th-convocation-ceremony"><img loading="lazy" src="/sites/default/files/styles/gallery_350x200_/public/Gallery/2025-02/472120560_993706796116592_7009577735441362284_n.jpg?itok=iUxqq7dg" alt="" typeof="Image" />
+
+</a>
+</div>
+ 
+<a href="/gallery/9th-convocation-ceremony" hreflang="en">9th Convocation Ceremony</a>
+</div></div></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-field-gallery-featured-image"><div class="field-content"><div class="boxshadowsg">
+<div class="item-image">
+  <a href="/gallery/tree-plantation-harela-festival"><img loading="lazy" src="/sites/default/files/styles/gallery_350x200_/public/Gallery/2024-07/DSC_0538.JPG?itok=r18LpFfC" alt="" typeof="Image" />
+
+</a>
+</div>
+ 
+<a href="/gallery/tree-plantation-harela-festival" hreflang="en">Tree Plantation on Harela Festival</a>
+</div></div></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-field-gallery-featured-image"><div class="field-content"><div class="boxshadowsg">
+<div class="item-image">
+  <a href="/gallery/vaisavavaidayaalaya-kao-paunaravaasa-paesaevaraon-kae-vaikaasa-maen-yaogadaana-haetau"><img loading="lazy" src="/sites/default/files/styles/gallery_350x200_/public/Gallery/2022-12/WhatsApp%20Image%202022-12-03%20at%2014.24.12.jpeg?itok=xrdzav-Q" alt="" typeof="Image" />
+
+</a>
+</div>
+ 
+<a href="/gallery/vaisavavaidayaalaya-kao-paunaravaasa-paesaevaraon-kae-vaikaasa-maen-yaogadaana-haetau" hreflang="en">विश्वविद्यालय को पुनर्वास पेशेवरों के विकास में योगदान हेतु राष्ट्रीय पुरस्कार </a>
+</div></div></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-field-gallery-featured-image"><div class="field-content"><div class="boxshadowsg">
+<div class="item-image">
+  <a href="/gallery/medical-camp-adopted-village"><img loading="lazy" src="/sites/default/files/styles/gallery_350x200_/public/Gallery/2022-10/Health%20Camp-1.jpeg?itok=E4M2fntb" alt="" typeof="Image" />
+
+</a>
+</div>
+ 
+<a href="/gallery/medical-camp-adopted-village" hreflang="en">Medical Camp at Adopted Village</a>
+</div></div></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-field-gallery-featured-image"><div class="field-content"><div class="boxshadowsg">
+<div class="item-image">
+  <a href="/gallery/gandhi-jayanti-2022-celebration"><img loading="lazy" src="/sites/default/files/styles/gallery_350x200_/public/Gallery/2022-10/DSC_3845.JPG?itok=k9Q_eBS3" alt="" typeof="Image" />
+
+</a>
+</div>
+ 
+<a href="/gallery/gandhi-jayanti-2022-celebration" hreflang="en">Gandhi Jayanti-2022 Celebration</a>
+</div></div></div></div>
+         </div>
+             <div class="item">
+            <div><div class="views-field views-field-field-gallery-featured-image"><div class="field-content"><div class="boxshadowsg">
+<div class="item-image">
+  <a href="/gallery/national-nutrition-week-1-7-sept-2022"><img loading="lazy" src="/sites/default/files/styles/gallery_350x200_/public/Gallery/2022-09/IMG_20220905_122250.jpg?itok=SlTNyHKc" alt="" typeof="Image" />
+
+</a>
+</div>
+ 
+<a href="/gallery/national-nutrition-week-1-7-sept-2022" hreflang="en">National Nutrition Week  1-7 Sept  2022</a>
+</div></div></div></div>
+         </div>
+    
+</div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+</div></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				</div>  
+				  	<div class="gbb-row-wrapper section row-first-level  gbb-row  bg-size-default"  style=""  data-onepage-title="Brand">
+		  			    	<div class="bb-inner padding-small">  
+		      	<div class="bb-container container">
+			        	<div class="row row-wrapper">
+									<div  class="gsc-column col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12  " >
+	      <div class="column-inner  bg-size-cover  ">
+	         <div class="column-content-inner">
+	           <div><div class="widget block clearfix gsc-block-view  gsc-block-drupal block-view title-align-left  text-dark remove-margin-off" ><div class="views-element-container"><div class="banner-carousel gva-view js-view-dom-id-a61887a12fe29964d2db6b22a39f15fb5d6490cbca2d4f533bb921628e2b5a95">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="owl-carousel init-carousel-owl" data-items="5" data-items_lg="4" data-items_md="3" data-items_sm="2" data-items_xs="1" data-loop="0" data-speed="200" data-auto_play="1" data-auto_play_speed="1000" data-auto_play_timeout="3000" data-auto_play_hover="1" data-navigation="1" data-rewind_nav="0" data-pagination="0" data-mouse_drag="1" data-touch_drag="1">
+   
+   
+             <div class="item">
+            <div class="gva-carousel-5 text-center"><div class="views-field views-field-field-image"><div class="field-content"><a href="https://egazette.gov.in">
+<div class="item-image">
+  <img loading="lazy" src="/sites/default/files/styles/ads_banner/public/banner/eglogofinal.png?itok=LOc5Rf4B" alt="egazette" typeof="foaf:Image" />
+
+
+</div>
+</a></div></div></div>
+         </div>
+             <div class="item">
+            <div class="gva-carousel-5 text-center"><div class="views-field views-field-field-image"><div class="field-content"><a href="https://digitallocker.gov.in">
+<div class="item-image">
+  <img loading="lazy" src="/sites/default/files/styles/ads_banner/public/banner/digiLocker-Small.png?itok=0Vwirgrw" alt="dglocker" typeof="foaf:Image" />
+
+
+</div>
+</a></div></div></div>
+         </div>
+             <div class="item">
+            <div class="gva-carousel-5 text-center"><div class="views-field views-field-field-image"><div class="field-content"><a href="http://www.uou.ac.in/spoken-tutorial">
+<div class="item-image">
+  <img loading="lazy" src="/sites/default/files/styles/ads_banner/public/banner/spoken-tut-f.jpg?itok=1AseWAll" alt="st" typeof="foaf:Image" />
+
+
+</div>
+</a></div></div></div>
+         </div>
+             <div class="item">
+            <div class="gva-carousel-5 text-center"><div class="views-field views-field-field-image"><div class="field-content"><a href="https://uou.ac.in/announcement/2018/04/372">
+<div class="item-image">
+  <img loading="lazy" src="/sites/default/files/styles/ads_banner/public/banner/comp-fundamentals.png?itok=CkTWdrq-" alt="computer online courses" typeof="foaf:Image" />
+
+
+</div>
+</a></div></div></div>
+         </div>
+             <div class="item">
+            <div class="gva-carousel-5 text-center"><div class="views-field views-field-field-image"><div class="field-content"><a href="https://eg4.nic.in/UKHED/OPAC/Default.aspx?LIB_CODE=UOUCLIB">
+<div class="item-image">
+  <img loading="lazy" src="/sites/default/files/styles/ads_banner/public/banner/library-s.png?itok=bh_EcPTr" alt="egranthalaya" typeof="foaf:Image" />
+
+
+</div>
+</a></div></div></div>
+         </div>
+             <div class="item">
+            <div class="gva-carousel-5 text-center"><div class="views-field views-field-field-image"><div class="field-content"><a href="http://nad.gov.in/">
+<div class="item-image">
+  <img loading="lazy" src="/sites/default/files/styles/ads_banner/public/banner/nad1_0.jpg?itok=aCzLqrFz" alt="nad" typeof="foaf:Image" />
+
+
+</div>
+</a></div></div></div>
+         </div>
+             <div class="item">
+            <div class="gva-carousel-5 text-center"><div class="views-field views-field-field-image"><div class="field-content"><a href="http://www.uou.ac.in/nptel">
+<div class="item-image">
+  <img loading="lazy" src="/sites/default/files/styles/ads_banner/public/banner/ad-f_1.jpg?itok=7i0e7Gsc" alt="nptel" typeof="foaf:Image" />
+
+
+</div>
+</a></div></div></div>
+         </div>
+             <div class="item">
+            <div class="gva-carousel-5 text-center"><div class="views-field views-field-field-image"><div class="field-content"><a href="https://ndl.iitkgp.ac.in/">
+<div class="item-image">
+  <img loading="lazy" src="/sites/default/files/styles/ads_banner/public/banner/1_0.png?itok=dAOob4CU" alt="ndl" typeof="foaf:Image" />
+
+
+</div>
+</a></div></div></div>
+         </div>
+    
+</div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+</div></div>	         </div>  
+	      </div>
+        
+	    </div>
+	   	     	 			</div>
+    				</div>
+  				</div>  
+			  				</div>  
+		</div>  
+ </div> 
+</div>
+      
+    </div>
+  </div>
+
+  </div>
+</div>
+
+
+    </div>
+  </div>
+<div id="block-gavias-facdori-alumnisticky" class="block block-block-content block-block-content658740cc-7565-4371-a4b6-56d556670f6e no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div class="alumni-tab">
+  <a href="/alumni">Alumni Association</a>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+				</div>
+			
+					</div>
+	</div>
+</div>
+
+				</div>
+			</div>
+
+							<div class="highlighted area">
+					<div class="container">
+						  <div>
+    <div data-drupal-messages-fallback class="hidden"></div>
+
+  </div>
+
+					</div>
+				</div>
+			
+						
+		</div>
+	</div>
+
+	
+<footer id="footer" class="footer">
+  <div class="footer-inner">
+    
+         <div class="footer-top">
+        <div class="container">
+          <div class="row">
+            <div class="col-xl-12 col-lg-12 col-md-12 col-sm-12 col-xs-12">
+              <div class="before-footer clearfix area">
+                    <div>
+    <div id="block-gavias-facdori-rsssubscription" class="block block-block-content block-block-content9043cfc7-c48f-4499-a939-62038a2c55eb no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><div style="float:left;width:46%"><span style="font-size:22px;color:#fff;">Announcement Subscription</span>
+<div style="font-size:15px;">Get Latest Announcement to your Mail Box</div>
+</div>
+
+<div style="float:left;width:46%">
+<form action="https://feedburner.google.com/fb/a/mailverify" method="post" onsubmit="window.open('https://feedburner.google.com/fb/a/mailverify?uri=uoulive', 'popupwindow', 'scrollbars=yes,width=550,height=520');return true" style="border:0px solid #ccc;padding:3px;text-align:center;" target="popupwindow"><input name="email" placeholder="Enter Email Address" class="form-email required" type="text" required="required"> <input name="uri" type="hidden" value="uoulive"><input name="loc" type="hidden" value="en_US"><input type="submit" value="Subscribe" class="button js-form-submit form-submit">&nbsp;</form>
+</div></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+              </div>
+            </div>
+          </div>     
+        </div>   
+      </div> 
+          
+     <div class="footer-center">
+        <div class="container">      
+           <div class="row">
+                              <div class="footer-first col-xl-3 col-lg-3 col-md-12 col-sm-12 col-xs-12 footer-column">
+                    <div>
+    <div id="block-footeradmissiontitle-2" class="block block-block-content block-block-content5507852f-90fd-4f58-b34c-46233048dbb3">
+  
+      <h2 class="block-title" ><span>Admission</span></h2>
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><ul>
+	<li>&nbsp;<a href="/prog?type=MD">Post Graduate Programmes</a></li>
+	<li>&nbsp;<a href="/prog?type=BD">Graduate Programmes</a></li>
+	<li>&nbsp;<a href="/prog?type=DD">P.G Diploma / Diploma Programmes</a></li>
+	<li>&nbsp;<a href="/prog?type=CD">Certificate Programmes</a></li>
+	<li>&nbsp;<a href="https://www.uou.ac.in/old-prospectus">Admission Prospectus</a></li>
+	<li>&nbsp;<a href="/rc">Regional/Study Centres</a></li>
+	<li>&nbsp;<a href="/admissions">Notices</a></li>
+	<li>&nbsp;<a href="/uouphd">Ph.D Programme</a></li>
+	<li>&nbsp;<a href="/mooc">University Approved MOOC Courses</a></li>
+</ul>
+
+<div align="left"><span style="font-size: 20px;
+	font-weight: bold;">Toll Free: 18001804025</span><br />
+<span style="font-size: 18px;
+	font-weight: bold;">+917037515087</span><br />
+(10 AM to 5 PM) | (Mon to Sat)</div>
+
+<div class="social-iconsf">Follow us on : <br/>
+  <a href="https://www.facebook.com/uoulive"  title="facebook"> 
+    <i class="fa fa-facebook-square" aria-hidden="true"></i>
+  </a>
+  <a href="https://x.com/uoulive" title="twitter"> 
+    <i class="fa fa-twitter-square" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.instagram.com/uouhldlive/" title="instagram">  
+    <i class="fa fa-instagram" aria-hidden="true"></i>
+  </a>
+  <a href="https://www.youtube.com/uoulive" title="youtube">
+    <i class="fa fa-youtube-square" aria-hidden="true"></i>
+  </a>
+ 
+ 
+</div>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+                </div> 
+              
+                             <div class="footer-second col-xl-3 col-lg-3 col-md-12 col-sm-12 col-xs-12 footer-column">
+                    <div>
+    <div id="block-examfootertitle-3" class="block block-block-content block-block-content4a23d37b-8ad8-4c24-8904-4dac497fd9e3">
+  
+      <h2 class="block-title" ><span>Exam</span></h2>
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><ul><li>&nbsp;<a href="/exam">Notices</a></li><li>&nbsp;<a href="/practical">Practical Exams</a></li><li>&nbsp;<a href="/results-main?sid=30">Results (Main Examination)</a></li><li>&nbsp;<a href="/results-back?sid=30">Results (Back Examination)</a></li><li>&nbsp;<a href="http://results.uou.ac.in/TransScriptResults.aspx">Download Transcript/MarkSheet</a></li><li>&nbsp;<a href="https://online.uou.ac.in/UoUStudentExamApplicationTermCondition.aspx">Back/Improvement Examination Form</a></li><li>&nbsp;<a href="https://online.uou.ac.in/SE_Scrutiny.aspx">Scrutiny Form</a></li><li>&nbsp;<a href="https://online.uou.ac.in/UoUStudentExamFormB_assignment.aspx">Back Assignment Form</a></li><li>&nbsp;<a href="https://online.uou.ac.in/econvocation/UoUECONFormAll.aspx" title="Apply for Degree Online">Apply for Degree Online</a></li><li>&nbsp;<a href="#" data-drupal-link-system-path="&lt;front&gt;" class="is-active" aria-current="page">Degree Verification</a></li></ul></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+                </div> 
+              
+                              <div class="footer-third col-xl-3 col-lg-3 col-md-12 col-sm-12 col-xs-12 footer-column">
+                    <div>
+    <div id="block-gavias-facdori-studentscornertitle" class="block block-block-content block-block-content050713ac-a100-413e-8ac6-56dec2e01ff2">
+  
+      <h2 class="block-title" ><span>Students Corner</span></h2>
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><ul><li>&nbsp;<a href="https://oneview.uou.ac.in/">Student Oneview</a></li><li>&nbsp;<a href="/assignment" data-drupal-link-system-path="node/249">Assignments</a></li><li>&nbsp;<a href="/programmes" data-drupal-link-system-path="node/168">Syllabus</a></li><li>&nbsp;<a href="/programmes" data-drupal-link-system-path="node/168">Study Learning Material (E-Books)</a></li><li>&nbsp;<a href="/video" data-drupal-link-system-path="video">Video Gallery</a></li><li>&nbsp;<a href="/old-question-papers" data-drupal-link-system-path="node/262">Download Old Question Papers</a></li><li>&nbsp;<a href="http://support.uou.ac.in/open.php">Register Your Complaint / Queries</a></li><li>&nbsp;<a href="http://support.uou.ac.in/tickets.php">Track Query Status</a></li><li>&nbsp;<a href="/workshop" data-drupal-link-system-path="workshop">Workshops</a></li><li>&nbsp;<a href="/placement" data-drupal-link-system-path="node/400">Placement Cell</a></li><li>&nbsp;<a href="https://uou.ac.in/alumni">Alumni Association</a></li><li><a href="/nss">National Service Scheme (NSS)</a></li><li><a href="https://ncte.gov.in/">National Council for Teacher Education</a></li><li><a href="https://online.uou.ac.in/SA_UpdateDEBID.aspx">Update DEB ID Link</a></li><li><a href="https://online.uou.ac.in/SA_UpdateABCID.aspx">Update ABC ID Link</a></li><li><a href="https://online.uou.ac.in/SA_FeeRefundForm.aspx">Online Fee Refund Form</a></li><li><a href="https://online.uou.ac.in/Student_PChangeTermCondition.aspx">Online Programme Change Form</a></li><li><a href="https://online.uou.ac.in/Student_App_Form_Printed_Books.aspx">Online Application of Printed Book</a></li><li><a href="https://online.uou.ac.in/SA_MFeeForm.aspx">Online Correction Form</a></li><li><a href="https://uou.ac.in/industry-connect-series">Industry Connect Series</a></li><li><a href="https://forms.gle/au3MtieCthKQjnW3A">Feedback Forms</a></li></ul></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+                </div> 
+              
+                               <div class="footer-four col-xl-3 col-lg-3 col-md-12 col-sm-12 col-xs-12 footer-column">
+                    <div>
+    <div id="block-gavias-facdori-quicklinks-2" class="block block-block-content block-block-content1b7da6ce-5682-4020-b673-82b1f650eb43">
+  
+      <h2 class="block-title" ><span>Quick Links</span></h2>
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><ul><li>&nbsp;<a href="https://www.uou.ac.in/downloads/12b/Public-Self-Disclosure-1.pdf">Public Self Disclosure</a></li><li>&nbsp;<a href="/forms">Essential Forms</a></li><li>&nbsp;<a href="/career">Careers</a></li><li>&nbsp;<a href="/tender">Tenders</a></li><li>&nbsp;<a href="/citizen-charter">Citizen Charter</a></li><li>&nbsp;<a href="/eos">SC/ST/OBC/Women Cell</a></li><li>&nbsp;<a href="/ciqa">Centre for Internal Quality Assurance (CIQA)</a></li><li>&nbsp;<a href="/sexualharassment">Sexual Harassment Committee</a></li><li>&nbsp;<a href="/nad-cell">NAD Cell</a></li><li>&nbsp;<a href="/disability-act">Disabilities Act, 2016</a></li><li>&nbsp;<a href="/udaan">UDAAN</a></li><li>&nbsp;<a href="/annual">Annual Reports</a></li><li><a href="https://uou.ac.in/monthlyreport">Monthly Reports</a></li><li>&nbsp;<a href="/rti">RTI</a></li><li>&nbsp;<a href="/oer-policy">OER Policy</a></li><li><a href="/green-campus">Green Campus</a></li><li><a href="https://uou.ac.in/adoptedvillage">Adopted Villages</a></li><li><a href="https://uou.ac.in/naac/4.2.3.1">Development of SLM</a></li><li><a href="https://uou.ac.in/ppr">Program Project Report (PPR)</a></li><li><a href="https://uou.ac.in/site-plan">Site Plan</a></li><li><a href="https://uou.ac.in/mom">Minutes of the Meetings&nbsp;</a></li><li><a href="https://uou.ac.in/convocation">Convocation</a></li><li><a href="https://career.uou.ac.in/LSC/LSCDispaly.aspx">Online application link to apply for Learner Support Centre</a></li><li><a href="/fire-safety">Fire Safety</a></li><li><a href="https://uou.ac.in/legal-aid-clinic">Legal Aid Clinic</a></li><li><a href="https://www.uou.ac.in/anti-ragging-cell">Anti Ragging Cell</a></li><li><a href="https://uou.ac.in/anti-drug-cell">Anti Drug Cell</a></li><li><a href="https://uou.ac.in/sites/default/files/2025-09/Guest-House-Indent-1.pdf">Guest House Indent form</a></li><li><a href="https://uou.ac.in/sites/default/files/2026-01/Guest-House.pdf">Guest House Room Rates</a></li></ul></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+                </div> 
+                         </div>   
+        </div>
+    </div>  
+  </div>   
+
+      <div class="copyright">
+      <div class="container">
+        <div class="copyright-inner">
+              <div>
+    <div id="block-copyright" class="block block-block-content block-block-content0cd1b8f2-e050-4522-bc21-56d8d99369b6 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><p>Copyright © 2025.Uttarakhand Open University, All rights reserved</p></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+<div class="views-element-container block block-views block-views-blocklast-updated-block-1 no-title" id="block-views-block-last-updated-block-1">
+  
+    
+      <div class="content block-content">
+      <div><div class="gva-view js-view-dom-id-7610c5575c6c8dbe6d6833d4887548045a4ce1ef319bb35bfe3d5b18c39d80de">
+  
+  
+  
+
+  
+  
+  
+
+  <div class="view-content-wrap">
+             <div class="item">
+       <div class="views-field views-field-changed"><span class="views-label views-label-changed">Last updated on: </span><span class="field-content"><time datetime="2026-02-20T23:26:16+05:30">20 Feb, 2026 - 23:26</time>
+</span></div>
+     </div>
+   </div>
+
+    
+
+  
+  
+
+  
+  
+</div>
+</div>
+
+    </div>
+  </div>
+<div id="block-hitstat" class="block block-block-content block-block-content732fe447-b21e-4dc2-9446-883261915c74 no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"> <!-- Histats.com  (div with counter) --><div id="histats_counter"></div>
+<!-- Histats.com  START  (aync)-->
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,2713014,4,111,175,25,00011111']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img src="//sstatic1.histats.com/0.gif?2713014&amp;101" alt="traffic analysis" border="0"></a></noscript>
+<!-- Histats.com  END  --></div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+        </div>   
+      </div>   
+    </div>
+  
+</footer>
+</div>
+
+  <div class="gva-quick-side quick-side">
+   <div class="side-content">
+       <div class="content-inner">
+         <a href="#" class="quick-side-close"><i class="fa fa-times"></i></a>
+           <div>
+    <div id="block-quicksidebar" class="block block-block-content block-block-contentf234f5b5-be11-4409-9b8d-e6ba5d36d61a no-title">
+  
+    
+      <div class="content block-content">
+        <div class="layout layout--onecol">
+    <div  class="layout__region layout__region--content">
+      
+            <div class="field field--name-body field--type-text-with-summary field--label-hidden field__item"><p class="text-align-center"><strong>For Administrative enquiries:</strong></p>
+
+<h3 class="text-align-center">Uttarakhand Open University</h3>
+
+<p class="text-align-center">Behind Transport Nagar, Vishwavidyalaya Marg,<br>
+Haldwani (Nainital) 263139 Uttarakhand</p>
+
+<h4 class="text-align-center"><strong>Toll Free :&nbsp;</strong>1800 180 4025<br>
+<strong>Operator :</strong>&nbsp;05946-286000</h4>
+
+<hr>
+<p class="text-align-center"><strong>Admissions :</strong>&nbsp;05946286002</p>
+
+<hr>
+<p class="text-align-center"><strong>Book Distribution Unit :&nbsp;</strong>05946-286001</p>
+
+<hr>
+<p class="text-align-center"><strong>Exam Section :</strong>&nbsp;05946-286022</p>
+
+<hr>
+<p class="text-align-center"><strong>Fax :</strong>&nbsp;05946-264232</p>
+</div>
+      
+    </div>
+  </div>
+
+    </div>
+  </div>
+
+  </div>
+
+       </div>  
+   </div>
+  </div>
+
+  </div>
+
+    
+    <script src="/core/assets/vendor/once/once.min.js?v=1.0.1"></script>
+<script src="/core/misc/debounce.js?v=10.3.6"></script>
+<script src="/core/assets/vendor/tabbable/index.umd.min.js?v=6.2.0"></script>
+<script src="/modules/colorbox/js/colorbox.js?v=10.3.6"></script>
+<script src="/modules/colorbox/styles/default/colorbox_style.js?v=10.3.6"></script>
+<script src="/libraries/colorbox/jquery.colorbox-min.js?v=10.3.6"></script>
+<script src="/modules/colorbox_inline/js/colorbox_inline.js?tar8pn"></script>
+<script src="/modules/google_analytics/js/google_analytics.js?v=10.3.6"></script>
+<script src="/core/misc/progress.js?v=10.3.6"></script>
+<script src="/core/assets/vendor/loadjs/loadjs.min.js?v=4.3.0"></script>
+<script src="/core/misc/announce.js?v=10.3.6"></script>
+<script src="/core/misc/message.js?v=10.3.6"></script>
+<script src="/core/misc/ajax.js?v=10.3.6"></script>
+<script src="/core/assets/vendor/js-cookie/js.cookie.min.js?v=3.0.5"></script>
+<script src="/modules/quicktabs/js/quicktabs.js?v=10.3.6"></script>
+<script src="/libraries/json2/json2.js?v=2"></script>
+<script src="/libraries/jquery.cycle/jquery.cycle.all.js?v=3.0.3"></script>
+<script src="/modules/views_slideshow/modules/views_slideshow_cycle/js/views_slideshow_cycle.js?tar8pn"></script>
+<script src="/libraries/jquery.hover-intent/jquery.hoverIntent.js?v=1.10.2"></script>
+<script src="/modules/views_slideshow/js/views_slideshow.js?v=10.3.6"></script>
+<script src="/modules/gavias_content_builder/vendor/skrollr.min.js?v=1.x"></script>
+<script src="/modules/gavias_content_builder/vendor/main.js?v=1.x"></script>
+
+    
+        <div id="gva-overlay"></div>
+  </body>
+</html>

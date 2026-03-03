@@ -1,0 +1,37 @@
+﻿C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 110 Introduction To Cloud Computing
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 120 Network Operating Systems
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 130 Cyber Security
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 150 Data Storage
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 112 ntroduction toI Digital  Electronics
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 121 Python Programming
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 160 Inforamtion Systems
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 192 Calculas for IT
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 110 Introduction To Cloud Computing\Past Papers
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 110 Introduction To Cloud Computing\Solutions
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 110 Introduction To Cloud Computing\Past Papers\SCC_110_Cloud_Computing_April_2023.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 110 Introduction To Cloud Computing\Past Papers\SCC_110_Cloud_Computing_Supp_July_2023.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 110 Introduction To Cloud Computing\Solutions\Answers_SCC110_Cloud_Computing.txt
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 110 Introduction To Cloud Computing\Solutions\Solutions_SCC_110_July_2023.md
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 120 Network Operating Systems\Past Papers
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 120 Network Operating Systems\Past Papers\SCC_120_Network_Operating_Systems_Linux.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 130 Cyber Security\Past Papers
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 130 Cyber Security\Solutions
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 130 Cyber Security\Past Papers\SCC_130_Cyber_Security_April_2023.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 130 Cyber Security\Past Papers\SCC_130_Cyber_Security_Supp_August_2022.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 130 Cyber Security\Past Papers\SCC_130_Cyber_Security_v2.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 130 Cyber Security\Solutions\Answers_SCC130_Cyber_Security.txt
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 130 Cyber Security\Solutions\Solutions_SCC_130_April_2023.md
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 150 Data Storage\Past Papers
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SCC 150 Data Storage\Past Papers\SCC_203_Computer_Network_Principles.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 112 ntroduction toI Digital  Electronics\Past Papers
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 112 ntroduction toI Digital  Electronics\Past Papers\SIT_112_Digital_Electronics.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 121 Python Programming\Past Papers
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 121 Python Programming\Past Papers\SIT_121_Operating_Systems.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 160 Inforamtion Systems\Past Papers
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 160 Inforamtion Systems\Past Papers\SIT_160_Information_Systems_Exam.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 192 Calculas for IT\Past Papers
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 192 Calculas for IT\Solutions
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 192 Calculas for IT\Past Papers\SIT_192_Calculus_April_2023.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 192 Calculas for IT\Past Papers\SIT_192_Calculus_April_2023_v2.pdf
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 192 Calculas for IT\Solutions\Answers_SIT192_Calculus.txt
+C:\Users\stanl\Desktop\vscodeprojects\studydocs\BSC Cloud Computing Notes\Bsc Cloud  Year One\Cloud Year One Semester Two\SIT 192 Calculas for IT\Solutions\Solutions_SIT_192_April_2023.md

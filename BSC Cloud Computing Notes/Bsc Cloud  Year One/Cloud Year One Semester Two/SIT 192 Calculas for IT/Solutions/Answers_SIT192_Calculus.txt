@@ -1,0 +1,53 @@
+SIT 192 Calculus for Information Technology (April 2023)
+
+Question One (30 Marks) - Compulsory
+a) f(g(x)) and g(f(x))
+f(x) = x^2 + 3x + 1, g(x) = x + 1
+f(g(x)) = (x+1)^2 + 3(x+1) + 1 = x^2 + 2x + 1 + 3x + 3 + 1 = x^2 + 5x + 5
+g(f(x)) = (x^2 + 3x + 1) + 1 = x^2 + 3x + 2
+
+b) First Principles Derivative of y = 3/sqrt(2x+1)
+f'(x) = lim(h->0) [f(x+h) - f(x)] / h
+y' = -3 * (1/2) * (2x+1)^(-3/2) * 2 = -3(2x+1)^(-3/2)
+
+c) Limits
+i) lim(x->inf) (2x^2 + 3x + 1) / (3x^2 - 5x + 2) = 2/3
+ii) lim(x->1) (x^2 - 1) / (x^2 - 3x + 2) = lim(x->1) (x-1)(x+1) / (x-1)(x-2) = lim(x->1) (x+1)/(x-2) = 2/-1 = -2
+
+d) Implicit Differentiation: x + xy + y = 2
+1 + y + x(dy/dx) + dy/dx = 0
+dy/dx(x + 1) = -1 - y
+dy/dx = -(1 + y) / (x + 1)
+At P(1, 2): dy/dx = -(1 + 2) / (1 + 1) = -3/2 = -1.5
+Tangent line: y - 2 = -1.5(x - 1) => y = -1.5x + 3.5
+
+e) Video Game Sales: s(t) = 250t^2 / (t^2 + 100)
+s'(t) = [500t(t^2 + 100) - 250t^2(2t)] / (t^2 + 100)^2
+s'(0) = 0. Interpretation: At introduction (t=0), sales are not yet changing.
+
+f) f(x) = [x^2 / (x+1)]^5
+f'(x) = 5[x^2 / (x+1)]^4 * [(2x(x+1) - x^2) / (x+1)^2] = 5[x^2 / (x+1)]^4 * [(x^2 + 2x) / (x+1)^2]
+
+g) h(x) = e^(2x^3) * (x^2 + x + 2)
+h'(x) = 6x^2 * e^(2x^3) * (x^2 + x + 2) + e^(2x^3) * (2x + 1)
+
+Question Two (20 Marks)
+a) X = 500e^(-2t)
+i) dX/dt = -1000e^(-2t)
+ii) At t=5, X = 500e^-10, dX/dt = -1000e^-10. Estimate for t=6: X(6) approx X(5) + dX/dt(1).
+
+b) Continuity at x=1:
+ax + 5 = x^2 - 3x + 4
+a(1) + 5 = 1 - 3 + 4 => a + 5 = 2 => a = -3
+
+c) P(t) = 100(t^2 + 5t + 5) / (t^2 + 10th + 30)
+i) Rate of change at t=5: P'(5) using quotient rule.
+ii) Long term (t->inf): P(t) -> 100%, rate of change -> 0.
+
+Question Four (20 Marks)
+a) f(x) = -2x^3 + 3x^2 + 12x - 5
+f'(x) = -6x^2 + 6x + 12 = -6(x^2 - x - 2) = -6(x-2)(x+1)
+Critical numbers: x=2, x=-1.
+f''(x) = -12x + 6
+f''(2) = -18 (Rel Max); f''(-1) = 18 (Rel Min).
+Graph: Intercepts and turning points (2, 15) and (-1, -12).

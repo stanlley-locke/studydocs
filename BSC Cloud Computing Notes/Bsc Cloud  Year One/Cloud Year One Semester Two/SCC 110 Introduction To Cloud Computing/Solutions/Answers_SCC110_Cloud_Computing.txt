@@ -1,0 +1,71 @@
+SCC 110 Introduction to Cloud Computing
+
+Question One (30 Marks)
+a) Virtualization: Creating virtual versions of hardware/software resources to run multiple OS on one physical machine.
+
+b) Differentiations:
+i. CNA (Compute Node Agent): Manages VMs on a node. VRM (Virtual Resource Management): Manages the entire cluster/site.
+ii. Tagged frame: Includes VLAN ID (802.1Q). Untagged frame: Standard frame with no VLAN ID.
+iii. Access link: Carries one VLAN. Trunk link: Carries multiple VLANs.
+iv. Broadcast: One-to-all communication. Unicast: One-to-one communication.
+
+c) Hypervisor characteristics:
+Partitioning, Isolation, Encapsulation, Hardware Independence.
+
+d) Para-virtualization (guest OS modified) vs Full Virtualization (guest OS unmodified).
+
+e) Concepts vs Cloud Computing:
+i. Parallel: Multi-CPU for one task.
+ii. Grid: Distributed resources for one goal.
+iii. Distributed: Networked computers coordinating actions.
+
+f) Deployment models:
+Public, Private, Hybrid, Community clouds.
+
+Question Two (20 Marks)
+a) Network virtualization:
+i. VLAN: Logical network segment.
+ii. Access switch: Connects end-user devices.
+iii. Trunk switch: Carries traffic for multiple VLANs.
+iv. Tagged frame: 802.1Q frame.
+
+b) Virtual network functions:
+i. MAC learning: Recording source MACs in a table.
+ii. Packet forwarding: Sending frames to the correct destination port.
+
+c) Storage terms:
+i. HDD (spinning disk) vs SSD (flash memory).
+ii. SATA (lower speed/cost) vs SAS (high performance/reliability).
+iii. SAN (block-level/dedicated network) vs NAS (file-level/IP network).
+
+Question Three (20 Marks)
+a) FusionCompute advantages:
+Resource pooling, High Availability (HA), Load balancing, Improved scalability.
+
+b) VRM functions:
+Resource scheduling, VM lifecycle management, User/Permission management, Performance monitoring, Alarm management.
+
+c) CNA functions:
+Providing virtualization resources for VMs, Managing VMs on the host.
+
+Question Four (20 Marks)
+a) Cloud computing: On-demand delivery of IT resources via the internet with pay-as-you-go pricing.
+
+b) Characteristics:
+On-demand self-service, Broad network access, Resource pooling, Rapid elasticity, Measured service.
+
+c) Service models:
+IaaS (Infrastructure), PaaS (Platform), SaaS (Software), DaaS (Desktop).
+
+Question Five (20 Marks)
+a) Serial computing limitations: Slow execution (one task at a time), low utilization, poor scalability.
+
+b) Parallel computing benefits: Much higher processing speed, ability to solve complex/large problems.
+
+c) Cloud Evolution:
+1.0: Virtualization/Consolidation.
+2.0: Resource Automation/IaaS.
+3.0: Cloud Native/Microservices/AI.
+
+d) Technological change in 2000:
+The advent of Utility Computing and the shift toward internet-based service infrastructure.
